@@ -1,6 +1,6 @@
 {
-  "attemptedAt": "2026-11-30T02:29:32.934Z",
-  "checkedAt": "2026-11-30T02:29:33.830Z",
+  "attemptedAt": "2026-12-01T09:51:42.713Z",
+  "checkedAt": "2026-12-01T09:51:44.036Z",
   "listComplete": true,
   "proofDomains": [
     "2mlab.kr",
@@ -127,12 +127,12 @@
     "yungyanggogo.kr"
   ],
   "mutationPerformed": false,
-  "totalSites": 15,
+  "totalSites": 14,
   "sourceChecks": [
     {
       "sourceIndex": 0,
-      "attemptedAt": "2026-11-30T02:29:32.935Z",
-      "checkedAt": "2026-11-30T02:29:33.439Z",
+      "attemptedAt": "2026-12-01T09:51:42.713Z",
+      "checkedAt": "2026-12-01T09:51:43.472Z",
       "listComplete": true,
       "publisherIds": [
         "pub-3050601904412736"
@@ -140,8 +140,8 @@
     },
     {
       "sourceIndex": 1,
-      "attemptedAt": "2026-11-30T02:29:33.439Z",
-      "checkedAt": "2026-11-30T02:29:33.830Z",
+      "attemptedAt": "2026-12-01T09:51:43.472Z",
+      "checkedAt": "2026-12-01T09:51:44.036Z",
       "listComplete": true,
       "publisherIds": [
         "pub-7865675606131621"
@@ -160,7 +160,7 @@
   "stateCounts": {
     "READY": 11,
     "GETTING_READY": 1,
-    "NEEDS_ATTENTION": 3
+    "NEEDS_ATTENTION": 2
   },
   "sites": [
     {
@@ -170,7 +170,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -181,7 +181,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -192,7 +192,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -203,7 +203,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -214,7 +214,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -225,7 +225,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "GETTING_READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -236,7 +236,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -247,7 +247,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -258,7 +258,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -269,7 +269,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-11-30T02:29:33.439Z"
+          "checkedAt": "2026-12-01T09:51:43.472Z"
         }
       ]
     },
@@ -280,7 +280,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-11-30T02:29:33.830Z"
+          "checkedAt": "2026-12-01T09:51:44.036Z"
         }
       ]
     },
@@ -291,18 +291,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-11-30T02:29:33.830Z"
-        }
-      ]
-    },
-    {
-      "domain": "spinkorea.kr",
-      "rawState": "NEEDS_ATTENTION",
-      "accountStates": [
-        {
-          "publisherId": "pub-7865675606131621",
-          "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-11-30T02:29:33.830Z"
+          "checkedAt": "2026-12-01T09:51:44.036Z"
         }
       ]
     }
