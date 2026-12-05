@@ -688,14 +688,14 @@ function TrafficBreakdownCell({ stat }: { stat: EnrichedSiteStat }) {
         <span className="keyword-chip keyword-direct">
           <b>src</b>
           <span>{source.dimension}</span>
-          <small>{formatChange(source.activeUsersChange)}</small>
+          <small>{formatTrafficBreakdownChange(source.activeUsersChange)}</small>
         </span>
       ) : null}
       {landing ? (
         <span className="keyword-chip keyword-other">
           <b>page</b>
           <span>{landing.dimension}</span>
-          <small>{formatChange(landing.activeUsersChange)}</small>
+          <small>{formatTrafficBreakdownChange(landing.activeUsersChange)}</small>
         </span>
       ) : null}
     </div>
@@ -1283,7 +1283,7 @@ function formatTrafficBreakdownTitle(stat: EnrichedSiteStat): string {
     sections.push(label);
     for (const row of rows) {
       sections.push(
-        `${row.dimension}: users ${formatNumber(row.activeUsers)} (${formatChange(row.activeUsersChange)}), sessions ${formatNumber(row.sessions)}`,
+        `${row.dimension}: users ${formatNumber(row.activeUsers)} (${formatTrafficBreakdownChange(row.activeUsersChange)}), sessions ${formatNumber(row.sessions)}`,
       );
     }
   };
@@ -1298,6 +1298,10 @@ function formatNumber(value: number): string {
 
 function formatPercent(value: number): string {
   return `${(value * 100).toFixed(1)}%`;
+}
+
+function formatTrafficBreakdownChange(value: number | null): string {
+  return value === null ? "이전 기간 비교 불가" : formatChange(value);
 }
 
 function formatChange(value: number | null): string {

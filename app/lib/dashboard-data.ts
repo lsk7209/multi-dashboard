@@ -88,8 +88,8 @@ export interface TrafficBreakdownMetric {
   dimension: string;
   activeUsers: number;
   sessions: number;
-  previousActiveUsers: number;
-  previousSessions: number;
+  previousActiveUsers: number | null;
+  previousSessions: number | null;
   activeUsersChange: number | null;
 }
 

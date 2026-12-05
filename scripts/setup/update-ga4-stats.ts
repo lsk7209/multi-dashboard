@@ -328,8 +328,8 @@ interface TrafficBreakdownMetric {
   dimension: string;
   activeUsers: number;
   sessions: number;
-  previousActiveUsers: number;
-  previousSessions: number;
+  previousActiveUsers: number | null;
+  previousSessions: number | null;
   activeUsersChange: number | null;
 }
 
@@ -850,14 +850,15 @@ export async function fetchGa4TrafficBreakdown(
 
   return [...current.entries()]
     .map(([dimension, metrics]) => {
-      const prior = previous.get(dimension) ?? { activeUsers: 0, sessions: 0 };
+      // Both reports contain at most ten rows. An omitted row is not a measured zero.
+      const prior = previous.get(dimension);
       return {
         dimension,
         ...metrics,
-        previousActiveUsers: prior.activeUsers,
-        previousSessions: prior.sessions,
+        previousActiveUsers: prior?.activeUsers ?? null,
+        previousSessions: prior?.sessions ?? null,
         activeUsersChange:
-          prior.activeUsers > 0
+          prior && prior.activeUsers > 0
             ? (metrics.activeUsers - prior.activeUsers) / prior.activeUsers
             : null,
       };
