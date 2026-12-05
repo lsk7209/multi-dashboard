@@ -405,7 +405,7 @@ sites:
     monetization: true
   - id: texturb
     name: texturb.com
-    enabled: true
+    enabled: false
     platform: wordpress
     url: https://texturb.com/
     wpRestBase: https://texturb.com/wp-json/wp/v2
@@ -531,7 +531,7 @@ sites:
     monetization: true
   - id: today2424
     name: today2424.kr
-    enabled: true
+    enabled: false
     platform: wordpress
     url: https://today2424.kr/
     wpRestBase: https://today2424.kr/wp-json/wp/v2
@@ -621,7 +621,7 @@ sites:
       localPath: D:\web\2mlabkr
   - id: spinkorea-2
     name: spinkorea.kr
-    enabled: true
+    enabled: false
     platform: static
     url: https://spinkorea.kr/
     wpRestBase: https://spinkorea.kr/wp-json/wp/v2
@@ -721,7 +721,7 @@ sites:
     monetization: false
   - id: cartain-2
     name: cartain.kr
-    enabled: true
+    enabled: false
     platform: static
     url: https://cartain.kr/
     wpRestBase: https://cartain.kr/wp-json/wp/v2
@@ -927,7 +927,7 @@ sites:
       localPath: D:\web\askorekr
   - id: gong365
     name: gong365.kr
-    enabled: true
+    enabled: false
     platform: wordpress
     url: https://gong365.kr/
     wpRestBase: https://gong365.kr/wp-json/wp/v2
@@ -949,7 +949,7 @@ sites:
     monetization: true
   - id: goesku
     name: goesku.com
-    enabled: true
+    enabled: false
     platform: nextjs
     url: https://goesku.com/
     wpRestBase: https://goesku.com/wp-json/wp/v2
@@ -1862,7 +1862,7 @@ sites:
     monetization: true
   - id: wonon-ehon365
     name: wonon.ehon365.kr
-    enabled: true
+    enabled: false
     platform: wordpress
     url: https://wonon.ehon365.kr/
     wpRestBase: https://wonon.ehon365.kr/wp-json/wp/v2

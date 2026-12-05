@@ -1,6 +1,6 @@
 {
   "decidedAt": "2026-11-15T05:12:01.664878+00:00",
-  "source": "Operator instruction 2026-11-15; production dashboard server groups at commit 45d9ac589496b5d428972b2db53758af9f3f283f",
+  "source": "Operator instruction 2026-11-15; production dashboard server groups at commit 45d9ac589496b5d428972b2db53758af9f3f283f; operator retirement exclusion confirmed 2026-12-05",
   "coreSites": [
     {
       "domain": "2mlab.kr",
@@ -45,10 +45,6 @@
     {
       "domain": "caregos.com",
       "host": "contabo"
-    },
-    {
-      "domain": "cartain.kr",
-      "host": "vercel"
     },
     {
       "domain": "certifi.kr",
@@ -135,16 +131,8 @@
       "host": "contabo"
     },
     {
-      "domain": "goesku.com",
-      "host": "vercel"
-    },
-    {
       "domain": "gold79.kr",
       "host": "contabo"
-    },
-    {
-      "domain": "gong365.kr",
-      "host": "vercel"
     },
     {
       "domain": "gover.kr",
@@ -343,10 +331,6 @@
       "host": "turbo2"
     },
     {
-      "domain": "spinkorea.kr",
-      "host": "contabo"
-    },
-    {
       "domain": "sssaass.com",
       "host": "turbo2"
     },
@@ -357,14 +341,6 @@
     {
       "domain": "tennisfrens.com",
       "host": "ovh"
-    },
-    {
-      "domain": "texturb.com",
-      "host": "ovh"
-    },
-    {
-      "domain": "today2424.kr",
-      "host": "vercel"
     },
     {
       "domain": "todaypharm.kr",
@@ -403,10 +379,6 @@
       "host": "ovh"
     },
     {
-      "domain": "wonon.ehon365.kr",
-      "host": "vercel"
-    },
-    {
       "domain": "workgogo.kr",
       "host": "vercel"
     },
@@ -432,6 +404,7 @@
     "blogsample2.nexttech7.com",
     "car.klick.kr",
     "car.luckyday.kr",
+    "cartain.kr",
     "chatgipt.kr",
     "comu.chatgipt.kr",
     "dog.klick.kr",
@@ -439,7 +412,9 @@
     "email.chatgipt.kr",
     "finance.2mlab.kr",
     "food.2mlab.kr",
+    "goesku.com",
     "gong.luckyday.kr",
+    "gong365.kr",
     "homeimer.com",
     "hos.dogspang.kr",
     "ko.klick.kr",
@@ -450,7 +425,11 @@
     "mohana.kr",
     "notebook.klick.kr",
     "phone.luckyday.kr",
+    "spinkorea.kr",
+    "texturb.com",
+    "today2424.kr",
     "travel.dogspang.kr",
-    "webtoon.klick.kr"
+    "webtoon.klick.kr",
+    "wonon.ehon365.kr"
   ]
 }

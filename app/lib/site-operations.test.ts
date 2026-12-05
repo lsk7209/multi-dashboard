@@ -31,11 +31,15 @@ describe("operator site policy", () => {
   it("locks the operator-approved production snapshot and covers every inventoried host", () => {
     const p = parseSiteOperationsPolicy(JSON.parse(readFileSync("data/site-operations-policy.json","utf8")))!;
     const inventory = JSON.parse(readFileSync("data/site-inventory.json","utf8"));
-    expect(p.coreSites).toHaveLength(106);
-    expect(p.pausedSites).toHaveLength(24);
+    expect(p.coreSites).toHaveLength(99);
+    expect(p.pausedSites).toHaveLength(31);
     expect(new Set([...p.coreSites.map(s=>s.domain),...p.pausedSites])).toEqual(new Set(inventory.sites.map((s:{domain:string})=>s.domain)));
     expect(operationStatus("mbti.tasko.kr",p)).toBe("paused");
     expect(operationStatus("food.2mlab.kr",p)).toBe("paused");
     expect(operationStatus("knewstory.kr",p)).toBe("core");
+    for (const domain of ["cartain.kr", "goesku.com", "gong365.kr", "spinkorea.kr", "texturb.com", "today2424.kr", "wonon.ehon365.kr"]) {
+      expect(operationStatus(domain,p)).toBe("paused");
+    }
+    expect(operationStatus("wedfairguide.com",p)).toBe("core");
   });
 });
