@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T02:08:11.924Z",
+  "generatedAt": "2026-12-07T02:19:42.612Z",
   "mutationPerformed": false,
   "ga4": {
-    "checkedAt": "2026-12-06T02:08:18.132Z",
+    "checkedAt": "2026-12-07T02:19:46.247Z",
     "complete": true,
     "accounts": 1,
     "properties": [
@@ -468,11 +468,6 @@
     ],
     "webStreams": [
       {
-        "property": "properties/511978714",
-        "domain": "knewstory.kr",
-        "measurementId": "G-JDDZSJER8C"
-      },
-      {
         "property": "properties/511994173",
         "domain": "2mlab.kr",
         "measurementId": "G-C0Q13SEY0J"
@@ -481,6 +476,11 @@
         "property": "properties/512019715",
         "domain": "luckyday.kr",
         "measurementId": "G-LHCBHFQ3HK"
+      },
+      {
+        "property": "properties/511978714",
+        "domain": "knewstory.kr",
+        "measurementId": "G-JDDZSJER8C"
       },
       {
         "property": "properties/512060443",
@@ -493,6 +493,11 @@
         "measurementId": "G-0HVL91L73S"
       },
       {
+        "property": "properties/515381693",
+        "domain": "klick.kr",
+        "measurementId": "G-56PDD9FJ9X"
+      },
+      {
         "property": "properties/513733245",
         "domain": "discparty.com",
         "measurementId": "G-R5T8LMK38M"
@@ -503,19 +508,9 @@
         "measurementId": "G-26XVC7KQBN"
       },
       {
-        "property": "properties/515381693",
-        "domain": "klick.kr",
-        "measurementId": "G-56PDD9FJ9X"
-      },
-      {
         "property": "properties/516256882",
         "domain": "haemongdream.com",
         "measurementId": "G-4DD3504NHM"
-      },
-      {
-        "property": "properties/517066030",
-        "domain": "healthgotoo.com",
-        "measurementId": "G-WMHY8QEC7Y"
       },
       {
         "property": "properties/516369797",
@@ -523,19 +518,9 @@
         "measurementId": "G-L167CCPS8E"
       },
       {
-        "property": "properties/517108655",
-        "domain": "dogspang.kr",
-        "measurementId": "G-KZK72Z4V75"
-      },
-      {
-        "property": "properties/517634776",
-        "domain": "coinyo.kr",
-        "measurementId": "G-1DHN7FS77L"
-      },
-      {
-        "property": "properties/518554091",
-        "domain": "cartain.kr",
-        "measurementId": "G-69KWFZVNCQ"
+        "property": "properties/517948231",
+        "domain": "travelpang.kr",
+        "measurementId": "G-DQ2LLVZK07"
       },
       {
         "property": "properties/517897382",
@@ -543,14 +528,29 @@
         "measurementId": "G-4BPRY10DEK"
       },
       {
-        "property": "properties/519577510",
-        "domain": "softwa.kr",
-        "measurementId": "G-2399V9D3BL"
+        "property": "properties/517634776",
+        "domain": "coinyo.kr",
+        "measurementId": "G-1DHN7FS77L"
       },
       {
-        "property": "properties/517948231",
-        "domain": "travelpang.kr",
-        "measurementId": "G-DQ2LLVZK07"
+        "property": "properties/517066030",
+        "domain": "healthgotoo.com",
+        "measurementId": "G-WMHY8QEC7Y"
+      },
+      {
+        "property": "properties/517108655",
+        "domain": "dogspang.kr",
+        "measurementId": "G-KZK72Z4V75"
+      },
+      {
+        "property": "properties/519578899",
+        "domain": "petinsuer.com",
+        "measurementId": "G-LZHWMJYV2C"
+      },
+      {
+        "property": "properties/518554091",
+        "domain": "cartain.kr",
+        "measurementId": "G-69KWFZVNCQ"
       },
       {
         "property": "properties/519536919",
@@ -558,9 +558,9 @@
         "measurementId": "G-XRJ448NND0"
       },
       {
-        "property": "properties/521236824",
-        "domain": "etique.kr",
-        "measurementId": "G-T0XDEL37RD"
+        "property": "properties/519577510",
+        "domain": "softwa.kr",
+        "measurementId": "G-2399V9D3BL"
       },
       {
         "property": "properties/520579523",
@@ -568,9 +568,9 @@
         "measurementId": "G-BX75JB1MM9"
       },
       {
-        "property": "properties/519578899",
-        "domain": "petinsuer.com",
-        "measurementId": "G-LZHWMJYV2C"
+        "property": "properties/521236824",
+        "domain": "etique.kr",
+        "measurementId": "G-T0XDEL37RD"
       },
       {
         "property": "properties/519582866",
@@ -588,14 +588,9 @@
         "measurementId": "G-SCTB6F7KWB"
       },
       {
-        "property": "properties/521782814",
-        "domain": "autoscares.com",
-        "measurementId": "G-B5DF450VWT"
-      },
-      {
-        "property": "properties/523266152",
-        "domain": "gover.kr",
-        "measurementId": "G-9RMH6FMB2N"
+        "property": "properties/521243475",
+        "domain": "luxurytraver.com",
+        "measurementId": "G-48P3C5MKRJ"
       },
       {
         "property": "properties/521243855",
@@ -603,9 +598,29 @@
         "measurementId": "G-X1XF83W80C"
       },
       {
-        "property": "properties/521243475",
-        "domain": "luxurytraver.com",
-        "measurementId": "G-48P3C5MKRJ"
+        "property": "properties/523266152",
+        "domain": "gover.kr",
+        "measurementId": "G-9RMH6FMB2N"
+      },
+      {
+        "property": "properties/523324426",
+        "domain": "estat.kr",
+        "measurementId": "G-83CLXETEJV"
+      },
+      {
+        "property": "properties/524548131",
+        "domain": "nicewomen.kr",
+        "measurementId": "G-Q9N8XB9558"
+      },
+      {
+        "property": "properties/521782814",
+        "domain": "autoscares.com",
+        "measurementId": "G-B5DF450VWT"
+      },
+      {
+        "property": "properties/524502961",
+        "domain": "esgyo.kr",
+        "measurementId": "G-9PHB2FYXSV"
       },
       {
         "property": "properties/532855163",
@@ -618,34 +633,19 @@
         "measurementId": "G-MXE2PMM4E6"
       },
       {
-        "property": "properties/524502961",
-        "domain": "esgyo.kr",
-        "measurementId": "G-9PHB2FYXSV"
-      },
-      {
-        "property": "properties/524548131",
-        "domain": "nicewomen.kr",
-        "measurementId": "G-Q9N8XB9558"
-      },
-      {
-        "property": "properties/523324426",
-        "domain": "estat.kr",
-        "measurementId": "G-83CLXETEJV"
-      },
-      {
         "property": "properties/532887366",
         "domain": "www.texturb.com",
         "measurementId": "G-0XP0CFXR0X"
       },
       {
-        "property": "properties/533744995",
-        "domain": "mbti.tasko.kr",
-        "measurementId": "G-NMW0CRZ2D7"
-      },
-      {
         "property": "properties/533614337",
         "domain": "runmania.kr",
         "measurementId": "G-01M1XY4FM1"
+      },
+      {
+        "property": "properties/533744995",
+        "domain": "mbti.tasko.kr",
+        "measurementId": "G-NMW0CRZ2D7"
       },
       {
         "property": "properties/533748860",
@@ -658,21 +658,6 @@
         "measurementId": "G-81SF0V450Y"
       },
       {
-        "property": "properties/534005389",
-        "domain": "sellerpit.kr",
-        "measurementId": "G-HF22729VRB"
-      },
-      {
-        "property": "properties/534288708",
-        "domain": "bojo24.kr",
-        "measurementId": "G-ZQJVKK37Y2"
-      },
-      {
-        "property": "properties/534284697",
-        "domain": "esgyo.kr",
-        "measurementId": "G-1MJGZ1CVS1"
-      },
-      {
         "property": "properties/533760772",
         "domain": "nexttech7.com",
         "measurementId": "G-RH60S4JMVJ"
@@ -683,14 +668,9 @@
         "measurementId": "G-LV3YLJPLCP"
       },
       {
-        "property": "properties/534308136",
-        "domain": "chatgipt.kr",
-        "measurementId": "G-88SWNR1YS3"
-      },
-      {
-        "property": "properties/536008285",
-        "domain": "2mlab.kr",
-        "measurementId": "G-DRNYNWDVR3"
+        "property": "properties/534284697",
+        "domain": "esgyo.kr",
+        "measurementId": "G-1MJGZ1CVS1"
       },
       {
         "property": "properties/534313222",
@@ -698,14 +678,24 @@
         "measurementId": "G-NPMV2G9KPK"
       },
       {
-        "property": "properties/535779756",
-        "domain": "ehon365.kr",
-        "measurementId": "G-6SQ4F96Y3C"
-      },
-      {
         "property": "properties/534327620",
         "domain": "today2424.kr",
         "measurementId": "G-N2V7ZZP184"
+      },
+      {
+        "property": "properties/534005389",
+        "domain": "sellerpit.kr",
+        "measurementId": "G-HF22729VRB"
+      },
+      {
+        "property": "properties/534288708",
+        "domain": "bojo24.kr",
+        "measurementId": "G-ZQJVKK37Y2"
+      },
+      {
+        "property": "properties/534308136",
+        "domain": "chatgipt.kr",
+        "measurementId": "G-88SWNR1YS3"
       },
       {
         "property": "properties/534356101",
@@ -713,14 +703,19 @@
         "measurementId": "G-W1K51D8SBX"
       },
       {
+        "property": "properties/535779756",
+        "domain": "ehon365.kr",
+        "measurementId": "G-6SQ4F96Y3C"
+      },
+      {
+        "property": "properties/536008285",
+        "domain": "2mlab.kr",
+        "measurementId": "G-DRNYNWDVR3"
+      },
+      {
         "property": "properties/536081634",
         "domain": "spinkorea.kr",
         "measurementId": "G-KY5S8XFJFG"
-      },
-      {
-        "property": "properties/536106465",
-        "domain": "ezfunnel.kr",
-        "measurementId": "G-9XSNSFF45N"
       },
       {
         "property": "properties/536122428",
@@ -728,24 +723,9 @@
         "measurementId": "G-NKMPGF4J87"
       },
       {
-        "property": "properties/536352221",
-        "domain": "coinyo.kr",
-        "measurementId": "G-XF9QHMC4F6"
-      },
-      {
-        "property": "properties/536550724",
-        "domain": "healthgotoo.com",
-        "measurementId": "G-JHB4QSD4TV"
-      },
-      {
-        "property": "properties/536358308",
-        "domain": "fastjob.kr",
-        "measurementId": "G-E79YB5RZDL"
-      },
-      {
-        "property": "properties/536558706",
-        "domain": "cartain.kr",
-        "measurementId": "G-N7JJFW6007"
+        "property": "properties/536106465",
+        "domain": "ezfunnel.kr",
+        "measurementId": "G-9XSNSFF45N"
       },
       {
         "property": "properties/536548785",
@@ -753,9 +733,34 @@
         "measurementId": "G-SN6CQZCRQX"
       },
       {
+        "property": "properties/536352221",
+        "domain": "coinyo.kr",
+        "measurementId": "G-XF9QHMC4F6"
+      },
+      {
         "property": "properties/536533161",
         "domain": "insupang.com",
         "measurementId": "G-1XXH5V0587"
+      },
+      {
+        "property": "properties/536358308",
+        "domain": "fastjob.kr",
+        "measurementId": "G-E79YB5RZDL"
+      },
+      {
+        "property": "properties/536550724",
+        "domain": "healthgotoo.com",
+        "measurementId": "G-JHB4QSD4TV"
+      },
+      {
+        "property": "properties/536558706",
+        "domain": "cartain.kr",
+        "measurementId": "G-N7JJFW6007"
+      },
+      {
+        "property": "properties/536559437",
+        "domain": "travelpang.kr",
+        "measurementId": "G-BLTPX3X6CC"
       },
       {
         "property": "properties/536564400",
@@ -773,14 +778,14 @@
         "measurementId": "G-P8LJ76FVM4"
       },
       {
-        "property": "properties/536559437",
-        "domain": "travelpang.kr",
-        "measurementId": "G-BLTPX3X6CC"
-      },
-      {
         "property": "properties/536651077",
         "domain": "autoscares.com",
         "measurementId": "G-S3DBYE2TWD"
+      },
+      {
+        "property": "properties/536662292",
+        "domain": "luxurytraver.com",
+        "measurementId": "G-WQBV340TRP"
       },
       {
         "property": "properties/536668384",
@@ -798,24 +803,14 @@
         "measurementId": "G-5VMV1NPV5M"
       },
       {
-        "property": "properties/536753109",
-        "domain": "estat.kr",
-        "measurementId": "G-LRJ1FE9715"
-      },
-      {
-        "property": "properties/536662292",
-        "domain": "luxurytraver.com",
-        "measurementId": "G-WQBV340TRP"
-      },
-      {
         "property": "properties/536833044",
         "domain": "homeimer.com",
         "measurementId": "G-FEL8N9DBHX"
       },
       {
-        "property": "properties/536856718",
-        "domain": "goesku.com",
-        "measurementId": "G-468TKLWG30"
+        "property": "properties/536753109",
+        "domain": "estat.kr",
+        "measurementId": "G-LRJ1FE9715"
       },
       {
         "property": "properties/536824904",
@@ -823,9 +818,9 @@
         "measurementId": "G-ZXLKF8Z95D"
       },
       {
-        "property": "properties/536902558",
-        "domain": "roadways.kr",
-        "measurementId": "G-MH1JSZH1XG"
+        "property": "properties/536856718",
+        "domain": "goesku.com",
+        "measurementId": "G-468TKLWG30"
       },
       {
         "property": "properties/536871374",
@@ -833,14 +828,9 @@
         "measurementId": "G-RHGM9HJVDY"
       },
       {
-        "property": "properties/537317309",
-        "domain": "sssaass.com",
-        "measurementId": "G-E53Q62EC2H"
-      },
-      {
-        "property": "properties/536928839",
-        "domain": "gong365.kr",
-        "measurementId": "G-5FJ0PMBPHJ"
+        "property": "properties/536902558",
+        "domain": "roadways.kr",
+        "measurementId": "G-MH1JSZH1XG"
       },
       {
         "property": "properties/536910323",
@@ -848,14 +838,29 @@
         "measurementId": "G-P2PS3SJ8KJ"
       },
       {
-        "property": "properties/537250213",
-        "domain": "todayshops.kr",
-        "measurementId": "G-8ZB3DMRXXT"
+        "property": "properties/536928839",
+        "domain": "gong365.kr",
+        "measurementId": "G-5FJ0PMBPHJ"
       },
       {
         "property": "properties/537125482",
         "domain": "lawer.kr",
         "measurementId": "G-ZP9JY25DV0"
+      },
+      {
+        "property": "properties/537250213",
+        "domain": "todayshops.kr",
+        "measurementId": "G-8ZB3DMRXXT"
+      },
+      {
+        "property": "properties/537317309",
+        "domain": "sssaass.com",
+        "measurementId": "G-E53Q62EC2H"
+      },
+      {
+        "property": "properties/537331142",
+        "domain": "educaer.com",
+        "measurementId": "G-EPJM5700G9"
       },
       {
         "property": "properties/537937514",
@@ -873,14 +878,9 @@
         "measurementId": "G-GKTKWGYN4J"
       },
       {
-        "property": "properties/537331142",
-        "domain": "educaer.com",
-        "measurementId": "G-EPJM5700G9"
-      },
-      {
-        "property": "properties/538330802",
-        "domain": "gong.luckyday.kr",
-        "measurementId": "G-ZWPVZN27BX"
+        "property": "properties/538351492",
+        "domain": "notebook.klick.kr",
+        "measurementId": "G-GXSFN9Z1JQ"
       },
       {
         "property": "properties/538367953",
@@ -893,11 +893,6 @@
         "measurementId": "G-CL4NB3L8S7"
       },
       {
-        "property": "properties/538351492",
-        "domain": "notebook.klick.kr",
-        "measurementId": "G-GXSFN9Z1JQ"
-      },
-      {
         "property": "properties/538409598",
         "domain": "saju.tasko.kr",
         "measurementId": "G-JSH1S3FVQ3"
@@ -908,19 +903,14 @@
         "measurementId": "G-9N5XSH5W0M"
       },
       {
-        "property": "properties/539176876",
-        "domain": "yesa.kr",
-        "measurementId": "G-92SCTLYGJF"
-      },
-      {
-        "property": "properties/539268592",
-        "domain": "picklefriend.kr",
-        "measurementId": "G-GL7VSTB156"
-      },
-      {
         "property": "properties/538418545",
         "domain": "petjigi.kr",
         "measurementId": "G-VF43X6349L"
+      },
+      {
+        "property": "properties/539176876",
+        "domain": "yesa.kr",
+        "measurementId": "G-92SCTLYGJF"
       },
       {
         "property": "properties/538469681",
@@ -928,9 +918,9 @@
         "measurementId": "G-17SWWC9DKM"
       },
       {
-        "property": "properties/539570439",
-        "domain": "smart.sellerpit.kr",
-        "measurementId": "G-BNVY0PQET2"
+        "property": "properties/538330802",
+        "domain": "gong.luckyday.kr",
+        "measurementId": "G-ZWPVZN27BX"
       },
       {
         "property": "properties/539592261",
@@ -938,9 +928,9 @@
         "measurementId": "G-8XYB27DRCP"
       },
       {
-        "property": "properties/539463615",
-        "domain": "sinhonjigi.ehon365.kr",
-        "measurementId": "G-H62XHNDF13"
+        "property": "properties/539570439",
+        "domain": "smart.sellerpit.kr",
+        "measurementId": "G-BNVY0PQET2"
       },
       {
         "property": "properties/539600556",
@@ -948,29 +938,14 @@
         "measurementId": "G-R127LB4THW"
       },
       {
-        "property": "properties/539606050",
-        "domain": "webtoon.klick.kr",
-        "measurementId": "G-F06R0SQLZN"
+        "property": "properties/539463615",
+        "domain": "sinhonjigi.ehon365.kr",
+        "measurementId": "G-H62XHNDF13"
       },
       {
-        "property": "properties/539677201",
-        "domain": "dog.klick.kr",
-        "measurementId": "G-FQHYQQL7Q0"
-      },
-      {
-        "property": "properties/539684317",
-        "domain": "dogswhere.com",
-        "measurementId": "G-MZ5SHKNXW2"
-      },
-      {
-        "property": "properties/539747744",
-        "domain": "travel.sellerpit.kr",
-        "measurementId": "G-4SBPER4XKP"
-      },
-      {
-        "property": "properties/539903323",
-        "domain": "jasamall.sellerpit.kr",
-        "measurementId": "G-HG4CB2V2KQ"
+        "property": "properties/539268592",
+        "domain": "picklefriend.kr",
+        "measurementId": "G-GL7VSTB156"
       },
       {
         "property": "properties/539658831",
@@ -978,9 +953,29 @@
         "measurementId": "G-09901YJY2H"
       },
       {
-        "property": "properties/540129650",
-        "domain": "campgogo.kr",
-        "measurementId": "G-1E6KZFZNS6"
+        "property": "properties/539684317",
+        "domain": "dogswhere.com",
+        "measurementId": "G-MZ5SHKNXW2"
+      },
+      {
+        "property": "properties/539677201",
+        "domain": "dog.klick.kr",
+        "measurementId": "G-FQHYQQL7Q0"
+      },
+      {
+        "property": "properties/539747744",
+        "domain": "travel.sellerpit.kr",
+        "measurementId": "G-4SBPER4XKP"
+      },
+      {
+        "property": "properties/539606050",
+        "domain": "webtoon.klick.kr",
+        "measurementId": "G-F06R0SQLZN"
+      },
+      {
+        "property": "properties/539903323",
+        "domain": "jasamall.sellerpit.kr",
+        "measurementId": "G-HG4CB2V2KQ"
       },
       {
         "property": "properties/540102091",
@@ -988,14 +983,14 @@
         "measurementId": "G-LBDHZHV504"
       },
       {
-        "property": "properties/540357516",
-        "domain": "workgogo.kr",
-        "measurementId": "G-ZBPZ0NYHWC"
-      },
-      {
         "property": "properties/540228738",
         "domain": "dullegilgogo.kr",
         "measurementId": "G-XDVPLTC3E5"
+      },
+      {
+        "property": "properties/540129650",
+        "domain": "campgogo.kr",
+        "measurementId": "G-1E6KZFZNS6"
       },
       {
         "property": "properties/540392169",
@@ -1003,19 +998,14 @@
         "measurementId": "G-CZ04JDMFC4"
       },
       {
-        "property": "properties/540673092",
-        "domain": "wattbenchs.com",
-        "measurementId": "G-V70KJ8GE9J"
+        "property": "properties/540455691",
+        "domain": "yungyanggogo.kr",
+        "measurementId": "G-92QVJS88F8"
       },
       {
-        "property": "properties/540469143",
-        "domain": "youkamap.kr",
-        "measurementId": "G-2PB8D7610M"
-      },
-      {
-        "property": "properties/540671690",
-        "domain": "caregos.com",
-        "measurementId": "G-Q0TB2VKNGR"
+        "property": "properties/540357516",
+        "domain": "workgogo.kr",
+        "measurementId": "G-ZBPZ0NYHWC"
       },
       {
         "property": "properties/540474596",
@@ -1023,24 +1013,14 @@
         "measurementId": "G-VZW89LG9MD"
       },
       {
-        "property": "properties/540455691",
-        "domain": "yungyanggogo.kr",
-        "measurementId": "G-92QVJS88F8"
+        "property": "properties/540469143",
+        "domain": "youkamap.kr",
+        "measurementId": "G-2PB8D7610M"
       },
       {
-        "property": "properties/542279941",
-        "domain": "coverclarityhealth.com",
-        "measurementId": "G-GYRK9P50CW"
-      },
-      {
-        "property": "properties/542279766",
-        "domain": "solarpaybackmap.com",
-        "measurementId": "G-85ET570CDB"
-      },
-      {
-        "property": "properties/542290124",
-        "domain": "kapti.kr",
-        "measurementId": "G-8REM1FQYW7"
+        "property": "properties/540673092",
+        "domain": "wattbenchs.com",
+        "measurementId": "G-V70KJ8GE9J"
       },
       {
         "property": "properties/541579004",
@@ -1048,14 +1028,39 @@
         "measurementId": "G-53NMV4GFGY"
       },
       {
-        "property": "properties/543424923",
-        "domain": "dogbreedcost.com",
-        "measurementId": "G-5FZSHME54N"
+        "property": "properties/540671690",
+        "domain": "caregos.com",
+        "measurementId": "G-Q0TB2VKNGR"
+      },
+      {
+        "property": "properties/542279766",
+        "domain": "solarpaybackmap.com",
+        "measurementId": "G-85ET570CDB"
+      },
+      {
+        "property": "properties/542279941",
+        "domain": "coverclarityhealth.com",
+        "measurementId": "G-GYRK9P50CW"
       },
       {
         "property": "properties/543441407",
         "domain": "patentgogo.com",
         "measurementId": "G-9LKQHKSWP3"
+      },
+      {
+        "property": "properties/542290124",
+        "domain": "kapti.kr",
+        "measurementId": "G-8REM1FQYW7"
+      },
+      {
+        "property": "properties/543434435",
+        "domain": "gradienttrail.com",
+        "measurementId": "G-JXKB19KWYF"
+      },
+      {
+        "property": "properties/543424923",
+        "domain": "dogbreedcost.com",
+        "measurementId": "G-5FZSHME54N"
       },
       {
         "property": "properties/544124021",
@@ -1073,11 +1078,6 @@
         "measurementId": "G-3NJ07LPVXD"
       },
       {
-        "property": "properties/543434435",
-        "domain": "gradienttrail.com",
-        "measurementId": "G-JXKB19KWYF"
-      },
-      {
         "property": "properties/544134188",
         "domain": "autorentlab.com",
         "measurementId": "G-QPQY1XHQK3"
@@ -1088,14 +1088,14 @@
         "measurementId": "G-K1V3GD9PWP"
       },
       {
-        "property": "properties/544137483",
-        "domain": "plategogo.com",
-        "measurementId": "G-EJT2ZBM14Q"
-      },
-      {
         "property": "properties/544164198",
         "domain": "kdramanote.com",
         "measurementId": "G-F41TQRYZW5"
+      },
+      {
+        "property": "properties/544137483",
+        "domain": "plategogo.com",
+        "measurementId": "G-EJT2ZBM14Q"
       },
       {
         "property": "properties/544179002",
@@ -1106,11 +1106,6 @@
         "property": "properties/545108775",
         "domain": "petcostlab.com",
         "measurementId": "G-SYW3K3WPTH"
-      },
-      {
-        "property": "properties/545221558",
-        "domain": "autopickgo.com",
-        "measurementId": "G-5WQ0TR8Q2M"
       },
       {
         "property": "properties/544197313",
@@ -1128,14 +1123,24 @@
         "measurementId": "G-T04GJF5W90"
       },
       {
-        "property": "properties/549415733",
-        "domain": "lo.klick.kr",
-        "measurementId": "G-9427MM2JR8"
+        "property": "properties/545221558",
+        "domain": "autopickgo.com",
+        "measurementId": "G-5WQ0TR8Q2M"
       },
       {
         "property": "properties/547033336",
         "domain": "shotsetup.com",
         "measurementId": "G-MW6JS8F2RB"
+      },
+      {
+        "property": "properties/549433726",
+        "domain": "ko.klick.kr",
+        "measurementId": "G-B69RFTXPDZ"
+      },
+      {
+        "property": "properties/549415733",
+        "domain": "lo.klick.kr",
+        "measurementId": "G-9427MM2JR8"
       },
       {
         "property": "properties/549431717",
@@ -1146,11 +1151,6 @@
         "property": "properties/547512172",
         "domain": "mohana.kr",
         "measurementId": "G-HG3679PEV7"
-      },
-      {
-        "property": "properties/549433726",
-        "domain": "ko.klick.kr",
-        "measurementId": "G-B69RFTXPDZ"
       },
       {
         "property": "properties/549437646",
@@ -1168,24 +1168,14 @@
         "measurementId": "G-7NCZDJBZQ7"
       },
       {
-        "property": "properties/550814434",
-        "domain": "jeompolab.com",
-        "measurementId": "G-FV3MPR6SWL"
-      },
-      {
         "property": "properties/549519780",
         "domain": "wonon.ehon365.kr",
         "measurementId": "G-GHW1NZJ8FE"
       },
       {
-        "property": "properties/552227671",
-        "domain": "item79.com",
-        "measurementId": "G-EB1HG3LPXH"
-      },
-      {
-        "property": "properties/550822302",
-        "domain": "lim01.soonsaak.co.kr",
-        "measurementId": "G-XWZFFV92CV"
+        "property": "properties/550814434",
+        "domain": "jeompolab.com",
+        "measurementId": "G-FV3MPR6SWL"
       },
       {
         "property": "properties/552090458",
@@ -1193,9 +1183,14 @@
         "measurementId": "G-QF5BNLWEZC"
       },
       {
-        "property": "properties/556050046",
-        "domain": "food.2mlab.kr",
-        "measurementId": "G-ZDB3M39G70"
+        "property": "properties/550822302",
+        "domain": "lim01.soonsaak.co.kr",
+        "measurementId": "G-XWZFFV92CV"
+      },
+      {
+        "property": "properties/552227671",
+        "domain": "item79.com",
+        "measurementId": "G-EB1HG3LPXH"
       },
       {
         "property": "properties/555938140",
@@ -1203,19 +1198,9 @@
         "measurementId": "G-HBGKMMZEN1"
       },
       {
-        "property": "properties/558204098",
-        "domain": "dog.nekau.com",
-        "measurementId": "G-MK28W1SNSN"
-      },
-      {
-        "property": "properties/558214540",
-        "domain": "nekau.com",
-        "measurementId": "G-0RT7147LNZ"
-      },
-      {
-        "property": "properties/558214157",
-        "domain": "travel.dogspang.kr",
-        "measurementId": "G-X63N3F0VTD"
+        "property": "properties/558093604",
+        "domain": "bit.coinyo.kr",
+        "measurementId": "G-MP871C8CSP"
       },
       {
         "property": "properties/558091977",
@@ -1223,14 +1208,29 @@
         "measurementId": "G-VJM42G9VVY"
       },
       {
-        "property": "properties/558093604",
-        "domain": "bit.coinyo.kr",
-        "measurementId": "G-MP871C8CSP"
+        "property": "properties/556050046",
+        "domain": "food.2mlab.kr",
+        "measurementId": "G-ZDB3M39G70"
+      },
+      {
+        "property": "properties/558204098",
+        "domain": "dog.nekau.com",
+        "measurementId": "G-MK28W1SNSN"
+      },
+      {
+        "property": "properties/558214157",
+        "domain": "travel.dogspang.kr",
+        "measurementId": "G-X63N3F0VTD"
       },
       {
         "property": "properties/558237812",
         "domain": "hos.dogspang.kr",
         "measurementId": "G-YZW3TDSVFS"
+      },
+      {
+        "property": "properties/558214540",
+        "domain": "nekau.com",
+        "measurementId": "G-0RT7147LNZ"
       },
       {
         "property": "properties/558243423",
@@ -1241,7 +1241,7 @@
     "failures": []
   },
   "gsc": {
-    "checkedAt": "2026-12-06T02:08:18.212Z",
+    "checkedAt": "2026-12-07T02:19:46.395Z",
     "complete": true,
     "properties": [
       {
@@ -1823,13 +1823,6 @@
       ],
       "duplicateStreams": [
         {
-          "domain": "knewstory.kr",
-          "propertyIds": [
-            "511978714",
-            "536122428"
-          ]
-        },
-        {
           "domain": "2mlab.kr",
           "propertyIds": [
             "511994173",
@@ -1844,11 +1837,25 @@
           ]
         },
         {
+          "domain": "knewstory.kr",
+          "propertyIds": [
+            "511978714",
+            "536122428"
+          ]
+        },
+        {
           "domain": "chatgipt.kr",
           "propertyIds": [
             "512060443",
             "512050444",
             "534308136"
+          ]
+        },
+        {
+          "domain": "klick.kr",
+          "propertyIds": [
+            "515381693",
+            "533748860"
           ]
         },
         {
@@ -1859,10 +1866,24 @@
           ]
         },
         {
-          "domain": "klick.kr",
+          "domain": "travelpang.kr",
           "propertyIds": [
-            "515381693",
-            "533748860"
+            "517948231",
+            "536559437"
+          ]
+        },
+        {
+          "domain": "insupang.com",
+          "propertyIds": [
+            "517897382",
+            "536533161"
+          ]
+        },
+        {
+          "domain": "coinyo.kr",
+          "propertyIds": [
+            "517634776",
+            "536352221"
           ]
         },
         {
@@ -1880,10 +1901,10 @@
           ]
         },
         {
-          "domain": "coinyo.kr",
+          "domain": "petinsuer.com",
           "propertyIds": [
-            "517634776",
-            "536352221"
+            "519578899",
+            "536670197"
           ]
         },
         {
@@ -1894,10 +1915,10 @@
           ]
         },
         {
-          "domain": "insupang.com",
+          "domain": "legalser.com",
           "propertyIds": [
-            "517897382",
-            "536533161"
+            "519536919",
+            "536573278"
           ]
         },
         {
@@ -1908,27 +1929,6 @@
           ]
         },
         {
-          "domain": "travelpang.kr",
-          "propertyIds": [
-            "517948231",
-            "536559437"
-          ]
-        },
-        {
-          "domain": "legalser.com",
-          "propertyIds": [
-            "519536919",
-            "536573278"
-          ]
-        },
-        {
-          "domain": "etique.kr",
-          "propertyIds": [
-            "521236824",
-            "536548785"
-          ]
-        },
-        {
           "domain": "finan.kr",
           "propertyIds": [
             "520579523",
@@ -1936,10 +1936,10 @@
           ]
         },
         {
-          "domain": "petinsuer.com",
+          "domain": "etique.kr",
           "propertyIds": [
-            "519578899",
-            "536670197"
+            "521236824",
+            "536548785"
           ]
         },
         {
@@ -1964,17 +1964,10 @@
           ]
         },
         {
-          "domain": "autoscares.com",
+          "domain": "luxurytraver.com",
           "propertyIds": [
-            "521782814",
-            "536651077"
-          ]
-        },
-        {
-          "domain": "gover.kr",
-          "propertyIds": [
-            "523266152",
-            "536824904"
+            "521243475",
+            "536662292"
           ]
         },
         {
@@ -1985,10 +1978,31 @@
           ]
         },
         {
-          "domain": "luxurytraver.com",
+          "domain": "gover.kr",
           "propertyIds": [
-            "521243475",
-            "536662292"
+            "523266152",
+            "536824904"
+          ]
+        },
+        {
+          "domain": "estat.kr",
+          "propertyIds": [
+            "523324426",
+            "536753109"
+          ]
+        },
+        {
+          "domain": "autoscares.com",
+          "propertyIds": [
+            "521782814",
+            "536651077"
+          ]
+        },
+        {
+          "domain": "esgyo.kr",
+          "propertyIds": [
+            "524502961",
+            "534284697"
           ]
         },
         {
@@ -2003,20 +2017,6 @@
           "propertyIds": [
             "525923821",
             "534005389"
-          ]
-        },
-        {
-          "domain": "esgyo.kr",
-          "propertyIds": [
-            "524502961",
-            "534284697"
-          ]
-        },
-        {
-          "domain": "estat.kr",
-          "propertyIds": [
-            "523324426",
-            "536753109"
           ]
         },
         {
