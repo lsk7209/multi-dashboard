@@ -1,0 +1,42 @@
+name: Check ChemiCloud GSC sitemaps
+
+on:
+  schedule:
+    - cron: "20 22 * * *"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Submit missing or issue-bearing sitemaps after safety checks"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chemicloud-gsc-sitemaps
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GCP_SA_KEY_JSON: ${{ secrets.GCP_SA_KEY_JSON }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Check authorized ChemiCloud sitemaps
+        run: |
+          if [[ "${{ github.event_name }}" == "schedule" || "${{ inputs.apply }}" == "true" ]]; then
+            pnpm chemicloud:sitemaps:check -- --apply
+          else
+            pnpm chemicloud:sitemaps:check
+          fi

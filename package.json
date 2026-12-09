@@ -114,6 +114,7 @@
     "traffic-keywords:validate": "tsx scripts/setup/validate-traffic-keywords.ts",
     "index-presence:update": "tsx scripts/setup/update-index-presence.ts",
     "sitemaps:refresh-stale": "tsx scripts/setup/refresh-stale-sitemaps.ts",
+    "chemicloud:sitemaps:check": "tsx scripts/setup/check-chemicloud-sitemaps.ts",
     "report:weekly": "tsx scripts/setup/weekly-report.ts",
     "setup:gsc": "tsx scripts/setup/01-register-gsc-users.ts",
     "setup:ga4": "tsx scripts/setup/02-register-ga4-bindings.ts",
