@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import Link from "next/link";
 import { AppHeader } from "./app-header";
 import { ServerSites } from "./server-sites";
 import { DomainPortfolio } from "./domain-portfolio";
@@ -30,6 +31,13 @@ export function ServerWorkspace() {
     <p className="workspace-notice" role="status">AdSense: 설정된 조회 연결 {inventory?.adsenseAccounts?.configuredSources ?? 0}개 중 완료 {inventory?.adsenseAccounts?.completeSources ?? 0}개 · 실패 {inventory?.adsenseAccounts?.failedSources ?? 0}개. 연결 계정 {(inventory?.adsenseAccounts?.discoveredPublisherIds ?? []).join(", ") || "미확인"}. 추가 계정은 연결 후 포함됩니다.</p>
     <section id="sites" className="workspace-sites" aria-label="사이트 탐색">
       <div className="workspace-section-heading"><h2>사이트 탐색</h2><p>기간을 선택해 GA4와 GSC를 비교하세요.</p></div>
+      <section className="workspace-overview" aria-label="Google 블로그">
+        <article>
+          <span>Google 블로그</span>
+          <strong><a href="https://dashcamcompare.blogspot.com/">dashcamcompare.blogspot.com</a></strong>
+          <small><Link href="/google-blogs">Google 블로그 관리</Link></small>
+        </article>
+      </section>
       {inventory ? <ServerSites sites={sites.map(site => serverSiteMetrics(site, snapshot?.stats ?? []))} /> : <p role="status">호스팅 현황을 불러오지 못했습니다.</p>}
     </section>
     <DomainPortfolio portfolio={inventory?.domainPortfolio ?? null} coreDomains={core.map(site => site.domain)} />
