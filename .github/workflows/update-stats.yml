@@ -46,6 +46,8 @@ jobs:
         run: pnpm setup:import-ga4-sites
 
       - name: Keep Autopickgo sitemap green
+        # One site's sitemap answering with an error must not stop the whole daily snapshot.
+        continue-on-error: true
         run: >-
           pnpm gsc:sitemap:submit --
           --site-url=https://autopickgo.com/
