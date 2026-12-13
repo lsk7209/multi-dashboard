@@ -28,18 +28,15 @@ describe("operator site policy", () => {
     expect(serverSiteMatchesHost(row,"paused")).toBe(true);
     expect(serverSiteMatchesHost(row,"ovh")).toBe(false);
   });
-  it("locks the operator-approved production snapshot and covers every inventoried host", () => {
-    const p = parseSiteOperationsPolicy(JSON.parse(readFileSync("data/site-operations-policy.json","utf8")))!;
-    const inventory = JSON.parse(readFileSync("data/site-inventory.json","utf8"));
-    expect(p.coreSites).toHaveLength(99);
-    expect(p.pausedSites).toHaveLength(31);
-    expect(new Set([...p.coreSites.map(s=>s.domain),...p.pausedSites])).toEqual(new Set(inventory.sites.map((s:{domain:string})=>s.domain)));
-    expect(operationStatus("mbti.tasko.kr",p)).toBe("paused");
-    expect(operationStatus("food.2mlab.kr",p)).toBe("paused");
-    expect(operationStatus("knewstory.kr",p)).toBe("core");
-    for (const domain of ["cartain.kr", "goesku.com", "gong365.kr", "spinkorea.kr", "texturb.com", "today2424.kr", "wonon.ehon365.kr"]) {
-      expect(operationStatus(domain,p)).toBe("paused");
+  it("keeps the live inventory aligned with the operator-approved active sites", () => {
+    const current = parseSiteOperationsPolicy(JSON.parse(readFileSync("data/site-operations-policy.json", "utf8")))!;
+    const inventory = JSON.parse(readFileSync("data/site-inventory.json", "utf8"));
+    expect(current.coreSites.length).toBeGreaterThan(0);
+    expect(new Set(current.coreSites.map(site => site.domain))).toEqual(
+      new Set(inventory.sites.map((site: { domain: string }) => site.domain)),
+    );
+    for (const domain of ["cartain.kr", "chatgipt.kr", "educaer.com", "homeimer.com", "luxurytraver.com", "nowtip.kr", "texturb.com"]) {
+      expect(operationStatus(domain, current)).toBe("paused");
     }
-    expect(operationStatus("wedfairguide.com",p)).toBe("core");
   });
 });

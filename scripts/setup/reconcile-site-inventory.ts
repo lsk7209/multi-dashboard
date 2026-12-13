@@ -4,6 +4,7 @@ import { pathToFileURL } from "node:url";
 import pLimit from "p-limit";
 import { applyAdSenseEvidence } from "../../app/lib/adsense-evidence.js";
 import { loadSites } from "./lib/sites.js";
+import { parseSiteOperationsPolicy } from "../../app/lib/site-operations.js";
 import { classifyHost, currentStagingTargets, exactApproval, hostingDisagreement, migrationAwareHost, type InventorySite, type SiteInventory } from "../../app/lib/site-inventory.js";
 
 async function readJson(file: string) {
@@ -11,27 +12,26 @@ async function readJson(file: string) {
 }
 
 export async function main() {
-  const sites = (await loadSites()).filter(site => !["tasko.kr", "kang4.com"].includes(new URL(site.url).hostname));
+  const policy = parseSiteOperationsPolicy(await readJson("data/site-operations-policy.json"));
+  if (!policy?.coreSites.length) throw new Error("Active site operations policy is missing");
+  const canonical = (domain: string) => domain.replace(/^www\./, "");
+  const managedDomains = [...new Set(policy.coreSites.map(site => canonical(site.domain)))];
+  const managed = new Set(managedDomains);
+  const sites = (await loadSites()).filter(site => managed.has(canonical(new URL(site.url).hostname)));
   const stats = await readJson("data/site-stats.json");
   const approval = await readJson("data/adsense-account-status-current.json");
   const google = await readJson("data/google-site-bindings-current.json");
   const hosting = await readJson("data/hosting-account-inventory-current.json");
   if (!Array.isArray(stats.stats) || !stats.generatedAt || !Array.isArray(approval.sites) || !google.ga4 || !google.gsc) throw new Error("Required source snapshot invalid");
-  const canonical = (domain: string) => domain.replace(/^www\./, "");
   const discoveredDomains: string[] = [...(google.ga4?.webStreams ?? []), ...(google.gsc?.properties ?? [])].filter((item: { domain: string | null }) => item.domain).map((item: { domain: string }) => canonical(item.domain));
-  const scope = await readJson("data/site-inventory-domains.json");
-  const hostingDomains: string[] = (hosting.accounts ?? []).filter((account: { checkedAt: string; role?: string }) => {
-    const age = Date.now() - Date.parse(account.checkedAt);
-    return account.role !== "retained_source" && Number.isFinite(age) && age >= -300000 && age < 7 * 86400000;
-  }).flatMap((account: { domains: string[] }) => account.domains);
-  for (const domain of new Set([...discoveredDomains, ...hostingDomains, ...scope.domains])) {
-    if (["kang4.com", "tasko.kr"].includes(domain) || sites.some(site => canonical(new URL(site.url).hostname) === domain)) continue;
+  for (const domain of managedDomains) {
+    if (sites.some(site => canonical(new URL(site.url).hostname) === domain)) continue;
     sites.push({ id: `discovered:${domain}`, enabled: false, platform: "static", url: `https://${domain}/`, monetization: true });
   }
   const limit = pLimit(8);
-  const domains = [...new Set(sites.map(site => new URL(site.url).hostname))];
+  const domains = managedDomains;
   const rows: InventorySite[] = await Promise.all(domains.map(domain => limit(async () => {
-    const configs = sites.filter(site => new URL(site.url).hostname === domain);
+    const configs = sites.filter(site => canonical(new URL(site.url).hostname) === domain);
     const site = configs.find(site => site.enabled) ?? configs[0]!;
     const dns = await Promise.allSettled([resolve4(domain), resolve6(domain), resolveCname(domain)]);
     const ipv4 = dns[0].status === "fulfilled" ? dns[0].value : [];
