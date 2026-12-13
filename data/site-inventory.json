@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T00:48:55.044203+09:00",
-  "statsGeneratedAt": "2026-12-13T09:06:18.886Z",
-  "adsenseCheckedAt": "2026-12-13T09:06:22.338Z",
+  "generatedAt": "2026-12-13T16:13:58.043Z",
+  "statsGeneratedAt": "2026-12-13T16:13:29.538Z",
+  "adsenseCheckedAt": "2026-12-13T16:13:32.988Z",
   "adsenseListComplete": true,
   "adsenseAccountSummary": {
     "total": 15,
     "ready": 11,
     "gettingReady": 2
   },
-  "googleBindingsCheckedAt": "2026-12-13T09:06:24.234Z",
+  "googleBindingsCheckedAt": "2026-12-13T16:13:35.105Z",
   "googleBindingsComplete": true,
   "sites": [
     {
@@ -28,17 +28,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:47.532Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "2mlab",
@@ -56,7 +57,7 @@
           "gscSiteUrl": "https://2mlab.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 19
+          "dailyUsers": 9
         }
       ],
       "discoveredGa4": [
@@ -82,7 +83,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -102,17 +103,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:47.979Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "Kickstart source - migration held"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "coinyo-alt",
@@ -143,7 +145,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -163,17 +165,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:47.657Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "nexttech"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "autopickgo",
@@ -204,7 +207,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -224,17 +227,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:47.562Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NEEDS_ATTENTION",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "autorentlab",
@@ -243,7 +247,7 @@
           "gscSiteUrl": "https://autorentlab.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 9
+          "dailyUsers": 12
         }
       ],
       "discoveredGa4": [
@@ -264,12 +268,12 @@
           {
             "publisherId": "pub-7865675606131621",
             "rawState": "NEEDS_ATTENTION",
-            "checkedAt": "2026-12-13T09:06:22.338Z"
+            "checkedAt": "2026-12-13T16:13:32.988Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -289,17 +293,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:47.603Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "autoscares",
@@ -317,7 +322,7 @@
           "gscSiteUrl": "https://autoscares.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 12
+          "dailyUsers": 17
         }
       ],
       "discoveredGa4": [
@@ -343,7 +348,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -363,17 +368,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:47.762Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "Kickstart source - migration held"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "coinyo-bit",
@@ -381,7 +387,7 @@
           "ga4PropertyId": "558093604",
           "gscSiteUrl": "https://bit.coinyo.kr/",
           "ga4Status": "ok",
-          "gscStatus": "ok",
+          "gscStatus": "api_error",
           "dailyUsers": 1
         }
       ],
@@ -404,7 +410,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -424,15 +430,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:47.869Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "bu-sellerpit",
@@ -461,7 +468,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -481,17 +488,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:48.227Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "campgogo",
@@ -500,7 +508,7 @@
           "gscSiteUrl": "https://campgogo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 6
+          "dailyUsers": 9
         }
       ],
       "discoveredGa4": [
@@ -520,7 +528,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -540,17 +548,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:48.412Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "static-local"
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "caregos",
@@ -559,7 +568,7 @@
           "gscSiteUrl": "https://caregos.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -570,11 +579,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "http://caregos.com/",
+          "siteUrl": "https://caregos.com/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://caregos.com/",
+          "siteUrl": "http://caregos.com/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -583,12 +592,12 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
       "domain": "certifi.kr",
-      "url": "https://www.certifi.kr/",
+      "url": "https://certifi.kr/",
       "enabled": true,
       "platform": "wordpress",
       "host": "turbo2",
@@ -603,17 +612,19 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:49.492Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200",
+        "redirect: www.certifi.kr"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "certifi",
@@ -621,8 +632,8 @@
           "ga4PropertyId": "537945374",
           "gscSiteUrl": "https://certifi.kr/",
           "ga4Status": "ok",
-          "gscStatus": "ok",
-          "dailyUsers": 9
+          "gscStatus": "api_error",
+          "dailyUsers": 6
         }
       ],
       "discoveredGa4": [
@@ -633,11 +644,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "https://certifi.kr/",
+          "siteUrl": "https://www.certifi.kr/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://www.certifi.kr/",
+          "siteUrl": "https://certifi.kr/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -648,7 +659,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -668,17 +679,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:48.658Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "coinyo",
@@ -722,7 +734,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -742,17 +754,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:48.638Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "coverclarityhealth",
@@ -761,7 +774,7 @@
           "gscSiteUrl": "https://coverclarityhealth.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -781,7 +794,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -801,17 +814,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:48.685Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "discparty",
@@ -842,7 +856,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -862,15 +876,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:48.728Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "dog-nekau",
@@ -879,7 +894,7 @@
           "gscSiteUrl": "https://dog.nekau.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 14
+          "dailyUsers": 13
         }
       ],
       "discoveredGa4": [
@@ -901,7 +916,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -921,17 +936,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:48.964Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NEEDS_ATTENTION",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "dogbreedcost",
@@ -961,12 +977,12 @@
           {
             "publisherId": "pub-7865675606131621",
             "rawState": "NEEDS_ATTENTION",
-            "checkedAt": "2026-12-13T09:06:22.338Z"
+            "checkedAt": "2026-12-13T16:13:32.988Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -986,15 +1002,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:49.328Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "dogspang",
@@ -1038,7 +1055,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1058,17 +1075,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:49.441Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "dogswhere",
@@ -1077,7 +1095,7 @@
           "gscSiteUrl": "sc-domain:dogswhere.com",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 8
+          "dailyUsers": 4
         }
       ],
       "discoveredGa4": [
@@ -1097,7 +1115,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1117,17 +1135,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.241Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "dolbomjigi-ehon365",
@@ -1156,7 +1175,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1176,17 +1195,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:49.828Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "doseogogo",
@@ -1206,11 +1226,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "http://doseogogo.kr/",
+          "siteUrl": "https://doseogogo.kr/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://doseogogo.kr/",
+          "siteUrl": "http://doseogogo.kr/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -1219,7 +1239,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1239,17 +1259,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:49.918Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "dullegilgogo",
@@ -1278,7 +1299,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1298,17 +1319,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.008Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "ehon365",
@@ -1317,7 +1339,7 @@
           "gscSiteUrl": "sc-domain:ehon365.kr",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 4
         }
       ],
       "discoveredGa4": [
@@ -1338,12 +1360,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -1363,17 +1385,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.182Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "estat",
@@ -1391,7 +1414,7 @@
           "gscSiteUrl": "https://estat.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 16
+          "dailyUsers": 7
         }
       ],
       "discoveredGa4": [
@@ -1417,7 +1440,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1437,17 +1460,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.306Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "etique",
@@ -1491,7 +1515,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1511,17 +1535,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.293Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "fastjob",
@@ -1566,12 +1591,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -1591,17 +1616,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.498Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "finan",
@@ -1645,49 +1671,63 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
-      "enabled": true,
-      "platform": "wordpress",
-      "accountHosts": [],
-      "stagingTargets": [],
-      "cname": [],
-      "configuredLocations": [],
-      "monetization": true,
-      "approval": "UNKNOWN",
-      "approvalCheckedAt": null,
-      "bindings": [],
-      "discoveredGa4": [
-        {
-          "measurementId": "G-9Q6MD49YX2",
-          "propertyId": "569323381"
-        }
-      ],
-      "discoveredGsc": [
-        {
-          "siteUrl": "https://frandia.kr/",
-          "permission": "Owner verified in Search Console"
-        }
-      ],
-      "issues": [],
       "domain": "frandia.kr",
       "url": "https://frandia.kr/",
+      "enabled": true,
+      "platform": "wordpress",
       "host": "turbo2",
       "hostStatus": "public_route_verified",
-      "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
-      "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+      "accountHosts": [],
+      "publicDnsAddresses": [
+        "158.247.209.217"
       ],
+      "stagingTargets": [],
       "addresses": [
         "158.247.209.217"
       ],
-      "publicDnsAddresses": [
-        "158.247.209.217"
-      ]
+      "cname": [],
+      "httpStatus": 200,
+      "checkedAt": "2026-12-13T16:13:50.884Z",
+      "evidence": [
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
+      ],
+      "configuredLocations": [],
+      "monetization": true,
+      "approval": "NOT_LISTED",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
+      "bindings": [
+        {
+          "id": "frandia",
+          "enabled": true,
+          "ga4PropertyId": "569323381",
+          "gscSiteUrl": "https://frandia.kr/",
+          "ga4Status": "ok",
+          "gscStatus": "auth_error",
+          "dailyUsers": 0
+        }
+      ],
+      "discoveredGa4": [
+        {
+          "propertyId": "569323381",
+          "measurementId": "G-9Q6MD49YX2"
+        }
+      ],
+      "discoveredGsc": [],
+      "issues": [
+        "공개 경로 확인 · 현재 계정 목록에서 정확한 도메인 미확인"
+      ],
+      "adsense": {
+        "accounts": [],
+        "coverage": "configured_accounts_complete",
+        "source": "adsense_management_api_v2",
+        "checkedAt": "2026-12-13T16:13:32.988Z"
+      }
     },
     {
       "domain": "go.sellerpit.kr",
@@ -1706,15 +1746,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.868Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "go-sellerpit",
@@ -1743,7 +1784,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1763,15 +1804,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:51.791Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "gold79",
@@ -1780,7 +1822,7 @@
           "gscSiteUrl": "https://gold79.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -1800,7 +1842,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1820,17 +1862,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:51.151Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "gover",
@@ -1874,7 +1917,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1894,17 +1937,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:50.969Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "gradienttrail",
@@ -1913,7 +1957,7 @@
           "gscSiteUrl": "https://gradienttrail.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -1924,11 +1968,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "sc-domain:gradienttrail.com",
+          "siteUrl": "https://gradienttrail.com/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://gradienttrail.com/",
+          "siteUrl": "sc-domain:gradienttrail.com",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -1937,7 +1981,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -1957,17 +2001,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:51.115Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "haemongdream",
@@ -1999,12 +2044,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -2024,17 +2069,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:51.606Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "healfood",
@@ -2052,7 +2098,7 @@
           "gscSiteUrl": "https://healfood.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -2078,7 +2124,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2098,17 +2144,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:51.605Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "healthgotoo",
@@ -2117,7 +2164,7 @@
           "gscSiteUrl": "https://healthgotoo.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 0
         },
         {
           "id": "healthgotoo-2",
@@ -2152,7 +2199,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2172,15 +2219,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:52.235Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "item79",
@@ -2189,7 +2237,7 @@
           "gscSiteUrl": "https://item79.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -2209,7 +2257,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2229,17 +2277,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:51.888Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "jasamall-sellerpit",
@@ -2259,11 +2308,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "sc-domain:jasamall.sellerpit.kr",
+          "siteUrl": "https://jasamall.sellerpit.kr/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://jasamall.sellerpit.kr/",
+          "siteUrl": "sc-domain:jasamall.sellerpit.kr",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -2274,7 +2323,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2294,15 +2343,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:51.645Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "jeompolab",
@@ -2331,7 +2381,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2351,15 +2401,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:52.692Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "joy-ehon365",
@@ -2388,7 +2439,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2408,17 +2459,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:52.486Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "kapti",
@@ -2447,7 +2499,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2467,10 +2519,11 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.516Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
@@ -2517,17 +2570,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:52.208Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "kdramanote",
@@ -2536,7 +2590,7 @@
           "gscSiteUrl": "https://kdramanote.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -2558,7 +2612,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2578,17 +2632,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:52.673Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "klick",
@@ -2606,7 +2661,7 @@
           "gscSiteUrl": "https://klick.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 81
+          "dailyUsers": 88
         }
       ],
       "discoveredGa4": [
@@ -2633,12 +2688,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -2658,17 +2713,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:52.918Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "lawer",
@@ -2712,7 +2768,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2732,17 +2788,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:52.677Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "legalser",
@@ -2786,7 +2843,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2806,17 +2863,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.285Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "limsight",
@@ -2825,7 +2883,7 @@
           "gscSiteUrl": "https://limsight.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 5
+          "dailyUsers": 4
         }
       ],
       "discoveredGa4": [
@@ -2847,7 +2905,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2867,17 +2925,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.348Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "localgeo",
@@ -2886,7 +2945,7 @@
           "gscSiteUrl": "https://localgeo.app/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -2906,7 +2965,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -2926,17 +2985,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.487Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "luckyday",
@@ -2981,12 +3041,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -3006,15 +3066,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.341Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "nekau",
@@ -3023,7 +3084,7 @@
           "gscSiteUrl": "https://nekau.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 8
+          "dailyUsers": 7
         }
       ],
       "discoveredGa4": [
@@ -3045,7 +3106,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z",
+        "checkedAt": "2026-12-13T16:13:32.988Z",
         "consoleObservation": {
           "domain": "nekau.com",
           "state": "GETTING_READY",
@@ -3073,17 +3134,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.413Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "nexttech7",
@@ -3092,7 +3154,7 @@
           "gscSiteUrl": "https://nexttech7.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 9
+          "dailyUsers": 5
         }
       ],
       "discoveredGa4": [
@@ -3115,12 +3177,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -3140,17 +3202,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.913Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "seoul"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "nongsusangogo",
@@ -3179,7 +3242,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3199,17 +3262,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.692Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "petcostlab",
@@ -3240,7 +3304,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3260,17 +3324,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:53.989Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "pethomepick",
@@ -3279,7 +3344,7 @@
           "gscSiteUrl": "sc-domain:pethomepick.com",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -3290,11 +3355,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "https://pethomepick.com/",
+          "siteUrl": "sc-domain:pethomepick.com",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "sc-domain:pethomepick.com",
+          "siteUrl": "https://pethomepick.com/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -3305,7 +3370,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3325,17 +3390,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:54.128Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "petinsuer",
@@ -3379,7 +3445,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3399,17 +3465,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:54.472Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "petjigi",
@@ -3438,7 +3505,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3458,17 +3525,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:54.754Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "picklefriend",
@@ -3477,7 +3545,7 @@
           "gscSiteUrl": "https://picklefriend.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -3497,7 +3565,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3517,15 +3585,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:54.795Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "picturebooks",
@@ -3554,7 +3623,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3574,17 +3643,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:54.672Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "plategogo",
@@ -3613,39 +3683,58 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
-      "enabled": true,
+      "domain": "postiz.item79.com",
+      "url": "https://postiz.item79.com/",
+      "enabled": false,
       "platform": "static",
+      "host": "contabo",
+      "hostStatus": "public_route_verified",
       "accountHosts": [],
+      "publicDnsAddresses": [
+        "13.140.77.84"
+      ],
       "stagingTargets": [],
+      "addresses": [
+        "13.140.77.84"
+      ],
       "cname": [],
+      "httpStatus": 200,
+      "checkedAt": "2026-12-13T16:13:54.701Z",
+      "evidence": [
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
+      ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "UNKNOWN",
       "approvalCheckedAt": null,
-      "bindings": [],
+      "bindings": [
+        {
+          "id": "discovered:postiz.item79.com",
+          "enabled": false,
+          "ga4PropertyId": null,
+          "gscSiteUrl": null,
+          "ga4Status": "not_collected",
+          "gscStatus": "not_collected",
+          "dailyUsers": null
+        }
+      ],
       "discoveredGa4": [],
       "discoveredGsc": [],
-      "issues": [],
-      "domain": "postiz.item79.com",
-      "url": "https://postiz.item79.com/auth",
-      "host": "contabo",
-      "hostStatus": "public_route_verified",
-      "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
-      "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+      "issues": [
+        "기존 현황에 등록 · 현재 연결 목록 미확인 · 운영 대상 등록 전"
       ],
-      "addresses": [
-        "13.140.77.84"
-      ],
-      "publicDnsAddresses": [
-        "13.140.77.84"
-      ]
+      "adsense": {
+        "accounts": [],
+        "coverage": "configured_accounts_complete",
+        "source": "unknown",
+        "checkedAt": null
+      }
     },
     {
       "domain": "pregnancy.ehon365.kr",
@@ -3664,17 +3753,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.076Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "pregnancy-ehon365",
@@ -3703,7 +3793,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3723,17 +3813,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:54.660Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "rndatlas",
@@ -3762,7 +3853,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3782,17 +3873,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.467Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "roadways",
@@ -3801,7 +3893,7 @@
           "gscSiteUrl": "https://roadways.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 7
+          "dailyUsers": 3
         }
       ],
       "discoveredGa4": [
@@ -3825,7 +3917,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3845,17 +3937,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.512Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "seoul"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "saju-tasko",
@@ -3864,7 +3957,7 @@
           "gscSiteUrl": "sc-domain:saju.tasko.kr",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 103
+          "dailyUsers": 66
         }
       ],
       "discoveredGa4": [
@@ -3886,7 +3979,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -3906,17 +3999,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.693Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "sellerpit",
@@ -3934,7 +4028,7 @@
           "gscSiteUrl": "https://sellerpit.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -3961,12 +4055,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -3986,17 +4080,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.379Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "nexttech"
       ],
       "monetization": true,
       "approval": "GETTING_READY",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "seniorlivingnote",
@@ -4005,7 +4100,7 @@
           "gscSiteUrl": "https://seniorlivingnote.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -4028,12 +4123,12 @@
           {
             "publisherId": "pub-7865675606131621",
             "rawState": "GETTING_READY",
-            "checkedAt": "2026-12-13T09:06:22.338Z"
+            "checkedAt": "2026-12-13T16:13:32.988Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4053,15 +4148,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.359Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "GETTING_READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "shotsetup",
@@ -4070,7 +4166,7 @@
           "gscSiteUrl": "https://shotsetup.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -4093,12 +4189,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "GETTING_READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -4118,17 +4214,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.551Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "smallhomepick",
@@ -4159,7 +4256,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4179,17 +4276,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:55.751Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "smart-sellerpit",
@@ -4198,7 +4296,7 @@
           "gscSiteUrl": "https://smart.sellerpit.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -4220,7 +4318,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4240,17 +4338,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.091Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "softwa",
@@ -4294,7 +4393,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4314,15 +4413,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.094Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "sorimate",
@@ -4331,7 +4431,7 @@
           "gscSiteUrl": "https://sorimate.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 3
         }
       ],
       "discoveredGa4": [
@@ -4353,7 +4453,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4373,17 +4473,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.077Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "sssaass",
@@ -4392,7 +4493,7 @@
           "gscSiteUrl": "https://sssaass.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -4414,7 +4515,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4434,17 +4535,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.836Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "temon",
@@ -4453,7 +4555,7 @@
           "gscSiteUrl": "sc-domain:temon.kr",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 18
+          "dailyUsers": 13
         }
       ],
       "discoveredGa4": [
@@ -4464,11 +4566,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "sc-domain:temon.kr",
+          "siteUrl": "https://temon.kr/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://temon.kr/",
+          "siteUrl": "sc-domain:temon.kr",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -4478,12 +4580,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -4503,17 +4605,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.544Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-13T09:06:21.577Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.403Z",
       "bindings": [
         {
           "id": "tennisfrens",
@@ -4522,7 +4625,7 @@
           "gscSiteUrl": "sc-domain:tennisfrens.com",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 31
+          "dailyUsers": 19
         }
       ],
       "discoveredGa4": [
@@ -4543,12 +4646,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-13T09:06:21.577Z"
+            "checkedAt": "2026-12-13T16:13:32.403Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:21.577Z"
+        "checkedAt": "2026-12-13T16:13:32.403Z"
       }
     },
     {
@@ -4568,17 +4671,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.880Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "todaypharm",
@@ -4587,7 +4691,7 @@
           "gscSiteUrl": "https://todaypharm.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 275
+          "dailyUsers": 243
         }
       ],
       "discoveredGa4": [
@@ -4598,11 +4702,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "https://www.todaypharm.kr/",
+          "siteUrl": "https://todaypharm.kr/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://todaypharm.kr/",
+          "siteUrl": "https://www.todaypharm.kr/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -4611,7 +4715,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4631,15 +4735,16 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.348Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "toolnavigo",
@@ -4670,7 +4775,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4690,17 +4795,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.677Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "trave",
@@ -4744,7 +4850,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4764,17 +4870,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:56.760Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo1"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.212.123",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "travel-sellerpit",
@@ -4783,7 +4890,7 @@
           "gscSiteUrl": "https://travel.sellerpit.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -4805,7 +4912,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4825,17 +4932,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:57.179Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "travelpang",
@@ -4869,7 +4977,7 @@
       "discoveredGsc": [
         {
           "siteUrl": "https://travelpang.kr/",
-          "permission": "Owner verified in Search Console"
+          "permission": "속성 목록에 있음"
         }
       ],
       "issues": [
@@ -4879,7 +4987,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4899,17 +5007,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:57.093Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "vercel"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "wedfairguide",
@@ -4918,7 +5027,7 @@
           "gscSiteUrl": "https://wedfairguide.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 10
         }
       ],
       "discoveredGa4": [
@@ -4938,7 +5047,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -4958,17 +5067,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:57.338Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: turbo2"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 158.247.209.217",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "yesa",
@@ -4977,7 +5087,7 @@
           "gscSiteUrl": "https://yesa.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 5
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -4999,7 +5109,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -5019,17 +5129,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:57.680Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "youkamap",
@@ -5038,7 +5149,7 @@
           "gscSiteUrl": "https://youkamap.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -5058,14 +5169,14 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
       "domain": "yourtripgo.com",
       "url": "https://yourtripgo.com/",
-      "enabled": false,
-      "platform": "static",
+      "enabled": true,
+      "platform": "wordpress",
       "host": "contabo",
       "hostStatus": "public_route_verified",
       "accountHosts": [],
@@ -5078,30 +5189,31 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:57.347Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: contabo"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 13.140.77.84",
+        "HTTPS 200"
       ],
       "configuredLocations": [],
       "monetization": true,
-      "approval": "UNKNOWN",
-      "approvalCheckedAt": null,
+      "approval": "NOT_LISTED",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
-          "id": "discovered:yourtripgo.com",
-          "enabled": false,
-          "ga4PropertyId": null,
-          "gscSiteUrl": null,
-          "ga4Status": "not_collected",
-          "gscStatus": "not_collected",
-          "dailyUsers": null
+          "id": "yourtripgo",
+          "enabled": true,
+          "ga4PropertyId": "569395650",
+          "gscSiteUrl": "https://yourtripgo.com/",
+          "ga4Status": "ok",
+          "gscStatus": "ok",
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
         {
-          "measurementId": "G-0Q1C5YC74S",
-          "propertyId": "569395650"
+          "propertyId": "569395650",
+          "measurementId": "G-0Q1C5YC74S"
         }
       ],
       "discoveredGsc": [
@@ -5110,22 +5222,20 @@
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "sc-domain:yourtripgo.com",
+          "siteUrl": "https://yourtripgo.com/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://yourtripgo.com/",
+          "siteUrl": "sc-domain:yourtripgo.com",
           "permission": "속성 목록에 있음"
         }
       ],
-      "issues": [
-        "Google 목록에서 발견 · 운영 대상 등록 전"
-      ],
+      "issues": [],
       "adsense": {
         "accounts": [],
         "coverage": "configured_accounts_complete",
-        "source": "unknown",
-        "checkedAt": null
+        "source": "adsense_management_api_v2",
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     },
     {
@@ -5145,17 +5255,18 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-14T00:48:55.044203+09:00",
+      "checkedAt": "2026-12-13T16:13:58.043Z",
       "evidence": [
-        "HTTPS GET 200",
-        "Current public route: ovh"
+        "시스템 DNS A/AAAA/CNAME",
+        "Google DNS: 51.79.206.71",
+        "HTTPS 200"
       ],
       "configuredLocations": [
         "kwangju"
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-13T09:06:22.338Z",
+      "approvalCheckedAt": "2026-12-13T16:13:32.988Z",
       "bindings": [
         {
           "id": "yungyanggogo",
@@ -5164,7 +5275,7 @@
           "gscSiteUrl": "https://yungyanggogo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 44
+          "dailyUsers": 45
         }
       ],
       "discoveredGa4": [
@@ -5184,7 +5295,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-13T09:06:22.338Z"
+        "checkedAt": "2026-12-13T16:13:32.988Z"
       }
     }
   ],

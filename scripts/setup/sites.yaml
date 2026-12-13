@@ -1968,3 +1968,21 @@ sites:
     ga4PropertyId: "558243423"
     gscSiteUrl: https://toolnavigo.com/
     monetization: true
+  - id: yourtripgo
+    name: yourtripgo.com
+    enabled: true
+    platform: wordpress
+    url: https://yourtripgo.com/
+    wpRestBase: https://yourtripgo.com/wp-json/wp/v2
+    ga4PropertyId: "569395650"
+    gscSiteUrl: https://yourtripgo.com/
+    monetization: true
+  - id: frandia
+    name: frandia.kr
+    enabled: true
+    platform: wordpress
+    url: https://frandia.kr/
+    wpRestBase: https://frandia.kr/wp-json/wp/v2
+    ga4PropertyId: "569323381"
+    gscSiteUrl: https://frandia.kr/
+    monetization: true

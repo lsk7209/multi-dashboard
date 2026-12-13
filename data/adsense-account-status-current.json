@@ -1,6 +1,6 @@
 {
-  "attemptedAt": "2026-12-13T09:06:20.788Z",
-  "checkedAt": "2026-12-13T09:06:22.338Z",
+  "attemptedAt": "2026-12-13T16:13:31.593Z",
+  "checkedAt": "2026-12-13T16:13:32.988Z",
   "listComplete": true,
   "proofDomains": [
     "2mlab.kr",
@@ -42,6 +42,7 @@
     "finan.kr",
     "finance.2mlab.kr",
     "food.2mlab.kr",
+    "frandia.kr",
     "go.sellerpit.kr",
     "goesku.com",
     "gold79.kr",
@@ -124,6 +125,7 @@
     "workgogo.kr",
     "yesa.kr",
     "youkamap.kr",
+    "yourtripgo.com",
     "yungyanggogo.kr"
   ],
   "mutationPerformed": false,
@@ -131,8 +133,8 @@
   "sourceChecks": [
     {
       "sourceIndex": 0,
-      "attemptedAt": "2026-12-13T09:06:20.789Z",
-      "checkedAt": "2026-12-13T09:06:21.577Z",
+      "attemptedAt": "2026-12-13T16:13:31.594Z",
+      "checkedAt": "2026-12-13T16:13:32.403Z",
       "listComplete": true,
       "publisherIds": [
         "pub-3050601904412736"
@@ -140,8 +142,8 @@
     },
     {
       "sourceIndex": 1,
-      "attemptedAt": "2026-12-13T09:06:21.577Z",
-      "checkedAt": "2026-12-13T09:06:22.338Z",
+      "attemptedAt": "2026-12-13T16:13:32.403Z",
+      "checkedAt": "2026-12-13T16:13:32.988Z",
       "listComplete": true,
       "publisherIds": [
         "pub-7865675606131621"
@@ -170,7 +172,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -181,7 +183,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -192,7 +194,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -203,7 +205,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -214,7 +216,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -225,7 +227,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -236,7 +238,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -247,7 +249,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "GETTING_READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -258,7 +260,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -269,7 +271,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T09:06:21.577Z"
+          "checkedAt": "2026-12-13T16:13:32.403Z"
         }
       ]
     },
@@ -280,7 +282,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-12-13T09:06:22.338Z"
+          "checkedAt": "2026-12-13T16:13:32.988Z"
         }
       ]
     },
@@ -291,7 +293,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-12-13T09:06:22.338Z"
+          "checkedAt": "2026-12-13T16:13:32.988Z"
         }
       ]
     },
@@ -302,7 +304,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "GETTING_READY",
-          "checkedAt": "2026-12-13T09:06:22.338Z"
+          "checkedAt": "2026-12-13T16:13:32.988Z"
         }
       ]
     }
