@@ -1,6 +1,6 @@
 {
-  "attemptedAt": "2026-12-13T16:13:31.593Z",
-  "checkedAt": "2026-12-13T16:13:32.988Z",
+  "attemptedAt": "2026-12-14T09:32:05.898Z",
+  "checkedAt": "2026-12-14T09:32:07.111Z",
   "listComplete": true,
   "proofDomains": [
     "2mlab.kr",
@@ -23,6 +23,7 @@
     "coinyo.kr",
     "coverclarityhealth.com",
     "crepika.com",
+    "dashcamcompare.blogspot.com",
     "discparty.com",
     "dog.klick.kr",
     "dog.nekau.com",
@@ -133,8 +134,8 @@
   "sourceChecks": [
     {
       "sourceIndex": 0,
-      "attemptedAt": "2026-12-13T16:13:31.594Z",
-      "checkedAt": "2026-12-13T16:13:32.403Z",
+      "attemptedAt": "2026-12-14T09:32:05.899Z",
+      "checkedAt": "2026-12-14T09:32:06.541Z",
       "listComplete": true,
       "publisherIds": [
         "pub-3050601904412736"
@@ -142,8 +143,8 @@
     },
     {
       "sourceIndex": 1,
-      "attemptedAt": "2026-12-13T16:13:32.403Z",
-      "checkedAt": "2026-12-13T16:13:32.988Z",
+      "attemptedAt": "2026-12-14T09:32:06.541Z",
+      "checkedAt": "2026-12-14T09:32:07.111Z",
       "listComplete": true,
       "publisherIds": [
         "pub-7865675606131621"
@@ -161,8 +162,8 @@
   },
   "stateCounts": {
     "READY": 11,
-    "GETTING_READY": 2,
-    "NEEDS_ATTENTION": 2
+    "GETTING_READY": 1,
+    "NEEDS_ATTENTION": 3
   },
   "sites": [
     {
@@ -172,7 +173,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -183,7 +184,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -194,7 +195,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -205,7 +206,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -216,7 +217,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -227,7 +228,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -238,7 +239,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -249,7 +250,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "GETTING_READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -260,7 +261,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -271,7 +272,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-13T16:13:32.403Z"
+          "checkedAt": "2026-12-14T09:32:06.541Z"
         }
       ]
     },
@@ -282,7 +283,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-12-13T16:13:32.988Z"
+          "checkedAt": "2026-12-14T09:32:07.111Z"
         }
       ]
     },
@@ -293,18 +294,18 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-12-13T16:13:32.988Z"
+          "checkedAt": "2026-12-14T09:32:07.111Z"
         }
       ]
     },
     {
       "domain": "seniorlivingnote.com",
-      "rawState": "GETTING_READY",
+      "rawState": "NEEDS_ATTENTION",
       "accountStates": [
         {
           "publisherId": "pub-7865675606131621",
-          "rawState": "GETTING_READY",
-          "checkedAt": "2026-12-13T16:13:32.988Z"
+          "rawState": "NEEDS_ATTENTION",
+          "checkedAt": "2026-12-14T09:32:07.111Z"
         }
       ]
     }

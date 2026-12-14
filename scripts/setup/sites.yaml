@@ -1986,3 +1986,12 @@ sites:
     ga4PropertyId: "569323381"
     gscSiteUrl: https://frandia.kr/
     monetization: true
+  - id: dashcamcompare-blogspot
+    name: dashcamcompare.blogspot.com
+    enabled: true
+    platform: wordpress
+    url: https://dashcamcompare.blogspot.com/
+    wpRestBase: https://dashcamcompare.blogspot.com/wp-json/wp/v2
+    ga4PropertyId: "569494976"
+    gscSiteUrl: https://dashcamcompare.blogspot.com/
+    monetization: true
