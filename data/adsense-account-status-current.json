@@ -1,6 +1,6 @@
 {
-  "attemptedAt": "2026-12-19T00:11:37.608Z",
-  "checkedAt": "2026-12-19T00:11:38.909Z",
+  "attemptedAt": "2026-12-19T23:49:25.445Z",
+  "checkedAt": "2026-12-19T23:49:26.322Z",
   "listComplete": true,
   "proofDomains": [
     "2mlab.kr",
@@ -134,8 +134,8 @@
   "sourceChecks": [
     {
       "sourceIndex": 0,
-      "attemptedAt": "2026-12-19T00:11:37.609Z",
-      "checkedAt": "2026-12-19T00:11:38.286Z",
+      "attemptedAt": "2026-12-19T23:49:25.446Z",
+      "checkedAt": "2026-12-19T23:49:25.933Z",
       "listComplete": true,
       "publisherIds": [
         "pub-3050601904412736"
@@ -143,8 +143,8 @@
     },
     {
       "sourceIndex": 1,
-      "attemptedAt": "2026-12-19T00:11:38.286Z",
-      "checkedAt": "2026-12-19T00:11:38.909Z",
+      "attemptedAt": "2026-12-19T23:49:25.933Z",
+      "checkedAt": "2026-12-19T23:49:26.322Z",
       "listComplete": true,
       "publisherIds": [
         "pub-7865675606131621"
@@ -162,8 +162,7 @@
   },
   "stateCounts": {
     "READY": 11,
-    "GETTING_READY": 1,
-    "NEEDS_ATTENTION": 3
+    "NEEDS_ATTENTION": 4
   },
   "sites": [
     {
@@ -173,7 +172,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -184,7 +183,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -195,7 +194,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -206,7 +205,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -217,7 +216,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -228,7 +227,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -239,18 +238,18 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
     {
       "domain": "shotsetup.com",
-      "rawState": "GETTING_READY",
+      "rawState": "NEEDS_ATTENTION",
       "accountStates": [
         {
           "publisherId": "pub-3050601904412736",
-          "rawState": "GETTING_READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "rawState": "NEEDS_ATTENTION",
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -261,7 +260,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -272,7 +271,7 @@
         {
           "publisherId": "pub-3050601904412736",
           "rawState": "READY",
-          "checkedAt": "2026-12-19T00:11:38.286Z"
+          "checkedAt": "2026-12-19T23:49:25.933Z"
         }
       ]
     },
@@ -283,7 +282,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-12-19T00:11:38.909Z"
+          "checkedAt": "2026-12-19T23:49:26.322Z"
         }
       ]
     },
@@ -294,7 +293,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-12-19T00:11:38.909Z"
+          "checkedAt": "2026-12-19T23:49:26.322Z"
         }
       ]
     },
@@ -305,7 +304,7 @@
         {
           "publisherId": "pub-7865675606131621",
           "rawState": "NEEDS_ATTENTION",
-          "checkedAt": "2026-12-19T00:11:38.909Z"
+          "checkedAt": "2026-12-19T23:49:26.322Z"
         }
       ]
     }
