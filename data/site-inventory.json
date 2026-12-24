@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T01:07:45.805Z",
-  "statsGeneratedAt": "2026-12-23T01:07:17.278Z",
-  "adsenseCheckedAt": "2026-12-23T01:07:20.239Z",
+  "generatedAt": "2026-12-24T01:11:16.037Z",
+  "statsGeneratedAt": "2026-12-24T01:10:47.083Z",
+  "adsenseCheckedAt": "2026-12-24T01:10:49.790Z",
   "adsenseListComplete": true,
   "adsenseAccountSummary": {
     "total": 15,
     "ready": 11,
     "gettingReady": 0
   },
-  "googleBindingsCheckedAt": "2026-12-23T01:07:21.897Z",
+  "googleBindingsCheckedAt": "2026-12-24T01:10:51.695Z",
   "googleBindingsComplete": true,
   "sites": [
     {
@@ -28,7 +28,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:34.584Z",
+      "checkedAt": "2026-12-24T01:11:00.576Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -39,7 +39,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "2mlab",
@@ -57,7 +57,7 @@
           "gscSiteUrl": "https://2mlab.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 5
+          "dailyUsers": 13
         }
       ],
       "discoveredGa4": [
@@ -83,7 +83,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -103,7 +103,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:34.835Z",
+      "checkedAt": "2026-12-24T01:11:00.794Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -114,7 +114,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "coinyo-alt",
@@ -145,7 +145,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -165,7 +165,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:34.747Z",
+      "checkedAt": "2026-12-24T01:11:00.226Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -176,7 +176,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "autopickgo",
@@ -185,7 +185,7 @@
           "gscSiteUrl": "https://autopickgo.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 9
+          "dailyUsers": 3
         }
       ],
       "discoveredGa4": [
@@ -207,7 +207,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -227,7 +227,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:34.610Z",
+      "checkedAt": "2026-12-24T01:11:00.340Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -238,7 +238,7 @@
       ],
       "monetization": true,
       "approval": "NEEDS_ATTENTION",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "autorentlab",
@@ -247,7 +247,7 @@
           "gscSiteUrl": "https://autorentlab.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 16
+          "dailyUsers": 12
         }
       ],
       "discoveredGa4": [
@@ -268,12 +268,12 @@
           {
             "publisherId": "pub-7865675606131621",
             "rawState": "NEEDS_ATTENTION",
-            "checkedAt": "2026-12-23T01:07:20.239Z"
+            "checkedAt": "2026-12-24T01:10:49.790Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -293,7 +293,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:34.749Z",
+      "checkedAt": "2026-12-24T01:11:00.109Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -304,7 +304,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "autoscares",
@@ -322,7 +322,7 @@
           "gscSiteUrl": "https://autoscares.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 12
+          "dailyUsers": 15
         }
       ],
       "discoveredGa4": [
@@ -348,7 +348,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -368,7 +368,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:34.768Z",
+      "checkedAt": "2026-12-24T01:11:00.470Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -379,7 +379,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "coinyo-bit",
@@ -388,7 +388,7 @@
           "gscSiteUrl": "https://bit.coinyo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -410,7 +410,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -430,7 +430,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.074Z",
+      "checkedAt": "2026-12-24T01:11:00.507Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -439,7 +439,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "bu-sellerpit",
@@ -468,7 +468,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -488,7 +488,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.172Z",
+      "checkedAt": "2026-12-24T01:11:01.073Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -499,7 +499,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "campgogo",
@@ -508,7 +508,7 @@
           "gscSiteUrl": "https://campgogo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 7
+          "dailyUsers": 4
         }
       ],
       "discoveredGa4": [
@@ -528,7 +528,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -548,7 +548,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.433Z",
+      "checkedAt": "2026-12-24T01:11:01.293Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -559,7 +559,7 @@
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "caregos",
@@ -568,7 +568,7 @@
           "gscSiteUrl": "https://caregos.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -579,11 +579,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "http://caregos.com/",
+          "siteUrl": "https://caregos.com/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://caregos.com/",
+          "siteUrl": "http://caregos.com/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -592,7 +592,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -612,7 +612,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.173Z",
+      "checkedAt": "2026-12-24T01:11:04.929Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -624,7 +624,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "certifi",
@@ -632,8 +632,8 @@
           "ga4PropertyId": "537945374",
           "gscSiteUrl": "https://certifi.kr/",
           "ga4Status": "ok",
-          "gscStatus": "api_error",
-          "dailyUsers": 8
+          "gscStatus": "ok",
+          "dailyUsers": 10
         }
       ],
       "discoveredGa4": [
@@ -659,7 +659,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -679,7 +679,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.738Z",
+      "checkedAt": "2026-12-24T01:11:01.670Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -690,7 +690,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "coinyo",
@@ -708,7 +708,7 @@
           "gscSiteUrl": "https://coinyo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 12
+          "dailyUsers": 3
         }
       ],
       "discoveredGa4": [
@@ -734,7 +734,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -754,7 +754,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.804Z",
+      "checkedAt": "2026-12-24T01:11:02.258Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -765,7 +765,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "coverclarityhealth",
@@ -774,7 +774,7 @@
           "gscSiteUrl": "https://coverclarityhealth.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -794,7 +794,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -814,7 +814,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.557Z",
+      "checkedAt": "2026-12-24T01:11:01.497Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -825,7 +825,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "discparty",
@@ -834,7 +834,7 @@
           "gscSiteUrl": "https://discparty.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 4
         }
       ],
       "discoveredGa4": [
@@ -856,7 +856,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -876,7 +876,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.759Z",
+      "checkedAt": "2026-12-24T01:11:01.315Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -885,7 +885,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "dog-nekau",
@@ -894,7 +894,7 @@
           "gscSiteUrl": "https://dog.nekau.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 10
+          "dailyUsers": 13
         }
       ],
       "discoveredGa4": [
@@ -916,7 +916,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -936,7 +936,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:35.882Z",
+      "checkedAt": "2026-12-24T01:11:02.106Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -947,7 +947,7 @@
       ],
       "monetization": true,
       "approval": "NEEDS_ATTENTION",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "dogbreedcost",
@@ -977,12 +977,12 @@
           {
             "publisherId": "pub-7865675606131621",
             "rawState": "NEEDS_ATTENTION",
-            "checkedAt": "2026-12-23T01:07:20.239Z"
+            "checkedAt": "2026-12-24T01:10:49.790Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1002,7 +1002,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:36.222Z",
+      "checkedAt": "2026-12-24T01:11:02.079Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -1011,7 +1011,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "dogspang",
@@ -1055,7 +1055,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1075,7 +1075,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:36.490Z",
+      "checkedAt": "2026-12-24T01:11:02.639Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 51.79.206.71",
@@ -1086,7 +1086,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "dogswhere",
@@ -1095,7 +1095,7 @@
           "gscSiteUrl": "sc-domain:dogswhere.com",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 8
+          "dailyUsers": 5
         }
       ],
       "discoveredGa4": [
@@ -1115,7 +1115,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1135,7 +1135,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.206Z",
+      "checkedAt": "2026-12-24T01:11:03.347Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 51.79.206.71",
@@ -1146,7 +1146,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "dolbomjigi-ehon365",
@@ -1175,7 +1175,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1195,7 +1195,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.384Z",
+      "checkedAt": "2026-12-24T01:11:03.505Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -1206,7 +1206,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "doseogogo",
@@ -1215,7 +1215,7 @@
           "gscSiteUrl": "https://doseogogo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -1239,7 +1239,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1259,7 +1259,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.039Z",
+      "checkedAt": "2026-12-24T01:11:03.658Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -1270,7 +1270,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "dullegilgogo",
@@ -1299,7 +1299,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1319,7 +1319,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:36.987Z",
+      "checkedAt": "2026-12-24T01:11:03.777Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -1330,7 +1330,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "ehon365",
@@ -1339,7 +1339,7 @@
           "gscSiteUrl": "sc-domain:ehon365.kr",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 7
         }
       ],
       "discoveredGa4": [
@@ -1360,12 +1360,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -1385,7 +1385,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.108Z",
+      "checkedAt": "2026-12-24T01:11:03.527Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -1396,7 +1396,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "estat",
@@ -1414,7 +1414,7 @@
           "gscSiteUrl": "https://estat.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 9
+          "dailyUsers": 24
         }
       ],
       "discoveredGa4": [
@@ -1440,7 +1440,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1460,7 +1460,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.329Z",
+      "checkedAt": "2026-12-24T01:11:03.663Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -1471,7 +1471,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "etique",
@@ -1480,7 +1480,7 @@
           "gscSiteUrl": "https://etique.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 13
         },
         {
           "id": "etique-2",
@@ -1515,7 +1515,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1535,7 +1535,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.567Z",
+      "checkedAt": "2026-12-24T01:11:03.896Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -1546,7 +1546,7 @@
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "fastjob",
@@ -1555,7 +1555,7 @@
           "gscSiteUrl": "https://fastjob.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 1
         },
         {
           "id": "fastjob-2",
@@ -1591,12 +1591,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -1616,7 +1616,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.033Z",
+      "checkedAt": "2026-12-24T01:11:04.749Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -1627,7 +1627,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "finan",
@@ -1636,7 +1636,7 @@
           "gscSiteUrl": "https://finan.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         },
         {
           "id": "finan-2",
@@ -1671,7 +1671,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1691,7 +1691,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:37.946Z",
+      "checkedAt": "2026-12-24T01:11:04.903Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -1700,7 +1700,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "frandia",
@@ -1726,7 +1726,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1746,7 +1746,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.474Z",
+      "checkedAt": "2026-12-24T01:11:05.027Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -1755,7 +1755,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "go-sellerpit",
@@ -1784,7 +1784,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1804,7 +1804,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.564Z",
+      "checkedAt": "2026-12-24T01:11:05.426Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -1813,7 +1813,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "gold79",
@@ -1842,7 +1842,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1862,7 +1862,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.183Z",
+      "checkedAt": "2026-12-24T01:11:05.377Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -1873,7 +1873,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "gover",
@@ -1882,7 +1882,7 @@
           "gscSiteUrl": "https://gover.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 5
+          "dailyUsers": 7
         },
         {
           "id": "gover-2",
@@ -1917,7 +1917,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -1937,7 +1937,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.247Z",
+      "checkedAt": "2026-12-24T01:11:04.697Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -1948,7 +1948,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "gradienttrail",
@@ -1968,11 +1968,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "https://gradienttrail.com/",
+          "siteUrl": "sc-domain:gradienttrail.com",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "sc-domain:gradienttrail.com",
+          "siteUrl": "https://gradienttrail.com/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -1981,7 +1981,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2001,7 +2001,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.212Z",
+      "checkedAt": "2026-12-24T01:11:04.895Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -2012,7 +2012,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "haemongdream",
@@ -2021,7 +2021,7 @@
           "gscSiteUrl": "https://haemongdream.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 32
+          "dailyUsers": 22
         }
       ],
       "discoveredGa4": [
@@ -2044,12 +2044,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -2069,7 +2069,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.540Z",
+      "checkedAt": "2026-12-24T01:11:06.188Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -2080,7 +2080,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "healfood",
@@ -2124,7 +2124,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2144,7 +2144,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.627Z",
+      "checkedAt": "2026-12-24T01:11:05.766Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -2155,7 +2155,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "healthgotoo",
@@ -2164,7 +2164,7 @@
           "gscSiteUrl": "https://healthgotoo.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 1
         },
         {
           "id": "healthgotoo-2",
@@ -2199,7 +2199,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2219,7 +2219,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.942Z",
+      "checkedAt": "2026-12-24T01:11:05.841Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -2228,7 +2228,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "item79",
@@ -2237,7 +2237,7 @@
           "gscSiteUrl": "https://item79.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 4
         }
       ],
       "discoveredGa4": [
@@ -2257,7 +2257,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2277,7 +2277,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:39.219Z",
+      "checkedAt": "2026-12-24T01:11:05.948Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -2288,7 +2288,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "jasamall-sellerpit",
@@ -2297,7 +2297,7 @@
           "gscSiteUrl": "https://jasamall.sellerpit.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -2308,11 +2308,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "https://jasamall.sellerpit.kr/",
+          "siteUrl": "sc-domain:jasamall.sellerpit.kr",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "sc-domain:jasamall.sellerpit.kr",
+          "siteUrl": "https://jasamall.sellerpit.kr/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -2323,7 +2323,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2343,7 +2343,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:38.843Z",
+      "checkedAt": "2026-12-24T01:11:05.722Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -2352,7 +2352,7 @@
       "configuredLocations": [],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "jeompolab",
@@ -2361,7 +2361,7 @@
           "gscSiteUrl": "https://jeompolab.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -2381,7 +2381,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2401,7 +2401,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:39.419Z",
+      "checkedAt": "2026-12-24T01:11:06.681Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -2410,7 +2410,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "joy-ehon365",
@@ -2419,7 +2419,7 @@
           "gscSiteUrl": "https://joy.ehon365.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 2
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -2439,7 +2439,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2459,7 +2459,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:39.674Z",
+      "checkedAt": "2026-12-24T01:11:07.021Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -2470,7 +2470,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "kapti",
@@ -2499,7 +2499,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2519,7 +2519,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:45.353Z",
+      "checkedAt": "2026-12-24T01:11:11.846Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -2570,7 +2570,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:39.285Z",
+      "checkedAt": "2026-12-24T01:11:06.575Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -2581,7 +2581,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "kdramanote",
@@ -2612,7 +2612,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2632,7 +2632,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:39.750Z",
+      "checkedAt": "2026-12-24T01:11:06.990Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -2643,7 +2643,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "klick",
@@ -2688,12 +2688,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -2713,7 +2713,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:39.916Z",
+      "checkedAt": "2026-12-24T01:11:07.096Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -2724,7 +2724,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "lawer",
@@ -2733,7 +2733,7 @@
           "gscSiteUrl": "https://lawer.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 2
         },
         {
           "id": "lawer-2",
@@ -2768,7 +2768,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2788,7 +2788,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:39.761Z",
+      "checkedAt": "2026-12-24T01:11:07.108Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -2799,7 +2799,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "legalser",
@@ -2808,7 +2808,7 @@
           "gscSiteUrl": "https://legalser.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 4
+          "dailyUsers": 8
         },
         {
           "id": "legalser-2",
@@ -2843,7 +2843,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2863,7 +2863,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:40.391Z",
+      "checkedAt": "2026-12-24T01:11:16.037Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -2874,7 +2874,7 @@
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "limsight",
@@ -2905,7 +2905,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2925,7 +2925,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:40.447Z",
+      "checkedAt": "2026-12-24T01:11:07.924Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 51.79.206.71",
@@ -2936,7 +2936,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "localgeo",
@@ -2965,7 +2965,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -2985,7 +2985,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:40.556Z",
+      "checkedAt": "2026-12-24T01:11:07.731Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -2996,7 +2996,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "luckyday",
@@ -3005,7 +3005,7 @@
           "gscSiteUrl": "sc-domain:luckyday.kr",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 70
+          "dailyUsers": 71
         },
         {
           "id": "luckyday-2",
@@ -3041,12 +3041,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -3066,7 +3066,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:40.523Z",
+      "checkedAt": "2026-12-24T01:11:07.727Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -3075,7 +3075,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "nekau",
@@ -3084,7 +3084,7 @@
           "gscSiteUrl": "https://nekau.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 11
+          "dailyUsers": 7
         }
       ],
       "discoveredGa4": [
@@ -3106,7 +3106,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z",
+        "checkedAt": "2026-12-24T01:10:49.790Z",
         "consoleObservation": {
           "domain": "nekau.com",
           "state": "GETTING_READY",
@@ -3134,7 +3134,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:40.533Z",
+      "checkedAt": "2026-12-24T01:11:07.875Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3145,7 +3145,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "nexttech7",
@@ -3175,12 +3175,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -3200,7 +3200,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:40.926Z",
+      "checkedAt": "2026-12-24T01:11:08.343Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3211,7 +3211,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "nongsusangogo",
@@ -3220,7 +3220,7 @@
           "gscSiteUrl": "https://nongsusangogo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 6
+          "dailyUsers": 3
         }
       ],
       "discoveredGa4": [
@@ -3240,7 +3240,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3260,7 +3260,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:40.591Z",
+      "checkedAt": "2026-12-24T01:11:07.901Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -3271,7 +3271,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "petcostlab",
@@ -3280,7 +3280,7 @@
           "gscSiteUrl": "https://petcostlab.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -3302,7 +3302,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3322,7 +3322,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:41.192Z",
+      "checkedAt": "2026-12-24T01:11:08.517Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -3333,7 +3333,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "pethomepick",
@@ -3342,7 +3342,7 @@
           "gscSiteUrl": "sc-domain:pethomepick.com",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -3353,11 +3353,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "sc-domain:pethomepick.com",
+          "siteUrl": "https://pethomepick.com/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://pethomepick.com/",
+          "siteUrl": "sc-domain:pethomepick.com",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -3368,7 +3368,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3388,7 +3388,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:41.035Z",
+      "checkedAt": "2026-12-24T01:11:08.569Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -3399,7 +3399,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "petinsuer",
@@ -3417,7 +3417,7 @@
           "gscSiteUrl": "https://petinsuer.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -3443,7 +3443,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3463,7 +3463,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:41.894Z",
+      "checkedAt": "2026-12-24T01:11:09.530Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 51.79.206.71",
@@ -3474,7 +3474,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "petjigi",
@@ -3503,7 +3503,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3523,7 +3523,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:41.993Z",
+      "checkedAt": "2026-12-24T01:11:09.769Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 51.79.206.71",
@@ -3534,7 +3534,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "picklefriend",
@@ -3563,7 +3563,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3583,7 +3583,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.023Z",
+      "checkedAt": "2026-12-24T01:11:09.540Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3592,7 +3592,7 @@
       "configuredLocations": [],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "picturebooks",
@@ -3621,7 +3621,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3641,7 +3641,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:41.500Z",
+      "checkedAt": "2026-12-24T01:11:09.701Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3652,7 +3652,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "plategogo",
@@ -3661,7 +3661,7 @@
           "gscSiteUrl": "https://plategogo.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -3681,7 +3681,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3701,7 +3701,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.151Z",
+      "checkedAt": "2026-12-24T01:11:10.085Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3751,7 +3751,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.169Z",
+      "checkedAt": "2026-12-24T01:11:10.140Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3762,7 +3762,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "pregnancy-ehon365",
@@ -3791,7 +3791,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3811,7 +3811,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:41.747Z",
+      "checkedAt": "2026-12-24T01:11:10.295Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3822,7 +3822,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "rndatlas",
@@ -3831,7 +3831,7 @@
           "gscSiteUrl": "https://rndatlas.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 16
         }
       ],
       "discoveredGa4": [
@@ -3851,7 +3851,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3871,7 +3871,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.745Z",
+      "checkedAt": "2026-12-24T01:11:11.448Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -3882,7 +3882,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "roadways",
@@ -3891,7 +3891,7 @@
           "gscSiteUrl": "https://roadways.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 7
+          "dailyUsers": 5
         }
       ],
       "discoveredGa4": [
@@ -3915,7 +3915,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3935,7 +3935,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.806Z",
+      "checkedAt": "2026-12-24T01:11:10.971Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -3946,7 +3946,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "saju-tasko",
@@ -3955,7 +3955,7 @@
           "gscSiteUrl": "sc-domain:saju.tasko.kr",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 73
+          "dailyUsers": 57
         }
       ],
       "discoveredGa4": [
@@ -3977,7 +3977,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -3997,7 +3997,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.981Z",
+      "checkedAt": "2026-12-24T01:11:11.003Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -4008,7 +4008,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "sellerpit",
@@ -4026,7 +4026,7 @@
           "gscSiteUrl": "https://sellerpit.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 6
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -4053,12 +4053,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -4078,7 +4078,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.744Z",
+      "checkedAt": "2026-12-24T01:11:10.868Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -4089,7 +4089,7 @@
       ],
       "monetization": true,
       "approval": "NEEDS_ATTENTION",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "seniorlivingnote",
@@ -4121,12 +4121,12 @@
           {
             "publisherId": "pub-7865675606131621",
             "rawState": "NEEDS_ATTENTION",
-            "checkedAt": "2026-12-23T01:07:20.239Z"
+            "checkedAt": "2026-12-24T01:10:49.790Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4146,7 +4146,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.823Z",
+      "checkedAt": "2026-12-24T01:11:11.081Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -4155,7 +4155,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NEEDS_ATTENTION",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "shotsetup",
@@ -4164,7 +4164,7 @@
           "gscSiteUrl": "https://shotsetup.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 1
+          "dailyUsers": 0
         }
       ],
       "discoveredGa4": [
@@ -4187,12 +4187,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "NEEDS_ATTENTION",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -4212,7 +4212,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:42.934Z",
+      "checkedAt": "2026-12-24T01:11:11.077Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -4223,7 +4223,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "smallhomepick",
@@ -4254,7 +4254,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4274,7 +4274,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:43.103Z",
+      "checkedAt": "2026-12-24T01:11:12.036Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -4285,7 +4285,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "smart-sellerpit",
@@ -4294,7 +4294,7 @@
           "gscSiteUrl": "https://smart.sellerpit.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -4316,7 +4316,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4336,7 +4336,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:43.842Z",
+      "checkedAt": "2026-12-24T01:11:12.161Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -4347,7 +4347,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "softwa",
@@ -4356,7 +4356,7 @@
           "gscSiteUrl": "https://softwa.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 6
+          "dailyUsers": 14
         },
         {
           "id": "softwa-2",
@@ -4391,7 +4391,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4411,7 +4411,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:43.561Z",
+      "checkedAt": "2026-12-24T01:11:11.772Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -4420,7 +4420,7 @@
       "configuredLocations": [],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "sorimate",
@@ -4451,7 +4451,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4471,7 +4471,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:43.524Z",
+      "checkedAt": "2026-12-24T01:11:11.974Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -4482,7 +4482,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "sssaass",
@@ -4491,7 +4491,7 @@
           "gscSiteUrl": "https://sssaass.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -4513,7 +4513,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4521,22 +4521,22 @@
       "url": "https://temon.kr/",
       "enabled": true,
       "platform": "nextjs",
-      "host": "ovh",
+      "host": "contabo",
       "hostStatus": "public_route_verified",
       "accountHosts": [],
       "publicDnsAddresses": [
-        "51.79.206.71"
+        "13.140.77.84"
       ],
       "stagingTargets": [],
       "addresses": [
-        "51.79.206.71"
+        "13.140.77.84"
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:43.888Z",
+      "checkedAt": "2026-12-24T01:11:12.849Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
-        "Google DNS: 51.79.206.71",
+        "Google DNS: 13.140.77.84",
         "HTTPS 200"
       ],
       "configuredLocations": [
@@ -4544,7 +4544,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "temon",
@@ -4553,7 +4553,7 @@
           "gscSiteUrl": "sc-domain:temon.kr",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 23
+          "dailyUsers": 22
         }
       ],
       "discoveredGa4": [
@@ -4564,11 +4564,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "https://temon.kr/",
+          "siteUrl": "sc-domain:temon.kr",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "sc-domain:temon.kr",
+          "siteUrl": "https://temon.kr/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -4578,12 +4578,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -4591,22 +4591,22 @@
       "url": "https://tennisfrens.com/",
       "enabled": true,
       "platform": "nextjs",
-      "host": "ovh",
+      "host": "contabo",
       "hostStatus": "public_route_verified",
       "accountHosts": [],
       "publicDnsAddresses": [
-        "51.79.206.71"
+        "13.140.77.84"
       ],
       "stagingTargets": [],
       "addresses": [
-        "51.79.206.71"
+        "13.140.77.84"
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:43.934Z",
+      "checkedAt": "2026-12-24T01:11:12.776Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
-        "Google DNS: 51.79.206.71",
+        "Google DNS: 13.140.77.84",
         "HTTPS 200"
       ],
       "configuredLocations": [
@@ -4614,7 +4614,7 @@
       ],
       "monetization": true,
       "approval": "READY",
-      "approvalCheckedAt": "2026-12-23T01:07:19.643Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.444Z",
       "bindings": [
         {
           "id": "tennisfrens",
@@ -4623,7 +4623,7 @@
           "gscSiteUrl": "sc-domain:tennisfrens.com",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 42
+          "dailyUsers": 33
         }
       ],
       "discoveredGa4": [
@@ -4644,12 +4644,12 @@
           {
             "publisherId": "pub-3050601904412736",
             "rawState": "READY",
-            "checkedAt": "2026-12-23T01:07:19.643Z"
+            "checkedAt": "2026-12-24T01:10:49.444Z"
           }
         ],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:19.643Z"
+        "checkedAt": "2026-12-24T01:10:49.444Z"
       }
     },
     {
@@ -4669,7 +4669,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:44.293Z",
+      "checkedAt": "2026-12-24T01:11:13.608Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 51.79.206.71",
@@ -4680,7 +4680,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "todaypharm",
@@ -4689,7 +4689,7 @@
           "gscSiteUrl": "https://todaypharm.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 6
+          "dailyUsers": 7
         }
       ],
       "discoveredGa4": [
@@ -4700,11 +4700,11 @@
       ],
       "discoveredGsc": [
         {
-          "siteUrl": "https://todaypharm.kr/",
+          "siteUrl": "https://www.todaypharm.kr/",
           "permission": "속성 목록에 있음"
         },
         {
-          "siteUrl": "https://www.todaypharm.kr/",
+          "siteUrl": "https://todaypharm.kr/",
           "permission": "속성 목록에 있음"
         }
       ],
@@ -4713,7 +4713,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4733,7 +4733,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:43.868Z",
+      "checkedAt": "2026-12-24T01:11:12.694Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -4742,7 +4742,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "toolnavigo",
@@ -4751,7 +4751,7 @@
           "gscSiteUrl": "https://toolnavigo.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -4773,7 +4773,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4793,7 +4793,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:44.494Z",
+      "checkedAt": "2026-12-24T01:11:13.215Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -4804,7 +4804,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "trave",
@@ -4813,7 +4813,7 @@
           "gscSiteUrl": "https://trave.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 10
+          "dailyUsers": 6
         },
         {
           "id": "trave-2",
@@ -4848,7 +4848,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4868,7 +4868,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:44.491Z",
+      "checkedAt": "2026-12-24T01:11:13.155Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.212.123",
@@ -4879,7 +4879,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "travel-sellerpit",
@@ -4888,7 +4888,7 @@
           "gscSiteUrl": "https://travel.sellerpit.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 0
+          "dailyUsers": 1
         }
       ],
       "discoveredGa4": [
@@ -4910,7 +4910,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -4930,7 +4930,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:44.817Z",
+      "checkedAt": "2026-12-24T01:11:13.473Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -4941,7 +4941,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "travelpang",
@@ -4957,9 +4957,9 @@
           "enabled": true,
           "ga4PropertyId": "536559437",
           "gscSiteUrl": "https://travelpang.kr/",
-          "ga4Status": "api_error",
-          "gscStatus": "api_error",
-          "dailyUsers": null
+          "ga4Status": "ok",
+          "gscStatus": "ok",
+          "dailyUsers": 3
         }
       ],
       "discoveredGa4": [
@@ -4985,7 +4985,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -5005,7 +5005,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:45.129Z",
+      "checkedAt": "2026-12-24T01:11:14.072Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -5016,7 +5016,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "wedfairguide",
@@ -5025,7 +5025,7 @@
           "gscSiteUrl": "https://wedfairguide.com/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 3
+          "dailyUsers": 2
         }
       ],
       "discoveredGa4": [
@@ -5045,7 +5045,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -5065,7 +5065,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:44.944Z",
+      "checkedAt": "2026-12-24T01:11:14.409Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 158.247.209.217",
@@ -5076,7 +5076,7 @@
       ],
       "monetization": false,
       "approval": "EXCLUDED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "yesa",
@@ -5107,7 +5107,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -5127,7 +5127,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:45.341Z",
+      "checkedAt": "2026-12-24T01:11:14.700Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -5138,7 +5138,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "youkamap",
@@ -5167,7 +5167,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -5187,7 +5187,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:45.258Z",
+      "checkedAt": "2026-12-24T01:11:14.055Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 13.140.77.84",
@@ -5196,7 +5196,7 @@
       "configuredLocations": [],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "yourtripgo",
@@ -5233,7 +5233,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     },
     {
@@ -5253,7 +5253,7 @@
       ],
       "cname": [],
       "httpStatus": 200,
-      "checkedAt": "2026-12-23T01:07:45.805Z",
+      "checkedAt": "2026-12-24T01:11:14.843Z",
       "evidence": [
         "시스템 DNS A/AAAA/CNAME",
         "Google DNS: 51.79.206.71",
@@ -5264,7 +5264,7 @@
       ],
       "monetization": true,
       "approval": "NOT_LISTED",
-      "approvalCheckedAt": "2026-12-23T01:07:20.239Z",
+      "approvalCheckedAt": "2026-12-24T01:10:49.790Z",
       "bindings": [
         {
           "id": "yungyanggogo",
@@ -5273,7 +5273,7 @@
           "gscSiteUrl": "https://yungyanggogo.kr/",
           "ga4Status": "ok",
           "gscStatus": "ok",
-          "dailyUsers": 18
+          "dailyUsers": 48
         }
       ],
       "discoveredGa4": [
@@ -5293,7 +5293,7 @@
         "accounts": [],
         "coverage": "configured_accounts_complete",
         "source": "adsense_management_api_v2",
-        "checkedAt": "2026-12-23T01:07:20.239Z"
+        "checkedAt": "2026-12-24T01:10:49.790Z"
       }
     }
   ],
